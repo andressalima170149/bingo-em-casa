@@ -1114,15 +1114,59 @@
       margin-bottom: 14px;
       padding: 14px 16px;
       border-radius: 14px;
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(244, 63, 94, 0.22));
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(244, 63, 94, 0.2));
       border: 2px solid var(--amber);
-      box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25);
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      box-shadow: 0 10px 30px rgba(245, 158, 11, 0.22);
+      flex-direction: column;
+      gap: 10px;
     }
     .claim-alert-bar.show { display: flex; }
+
+    .claim-queue-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: rgba(11, 16, 27, 0.65);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+    }
+
+    .tiebreak-alert-bar {
+      display: none;
+      margin-bottom: 14px;
+      padding: 12px 16px;
+      border-radius: 13px;
+      background: rgba(167, 139, 250, 0.16);
+      border: 1.5px solid #a78bfa;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tiebreak-alert-bar.show { display: flex; }
+
+    .player-win-banner {
+      padding: 14px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(245, 158, 11, 0.22));
+      border: 2px solid #10b981;
+      margin-bottom: 12px;
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.3);
+      animation: pulseGlow 1.6s infinite ease-in-out;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 14px rgba(16, 185, 129, 0.3); }
+      50% { box-shadow: 0 0 26px rgba(16, 185, 129, 0.65); }
+    }
+    .claim-btn.hit-ready {
+      background: #10b981;
+      border-color: #ecfdf5;
+      color: #052e16;
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.65);
+    }
 
     .online-player-row {
       display: flex;
@@ -1225,7 +1269,7 @@
       .ticket-cell.num.hit { background: #fde68a !important; color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
-<script id="embedded-state" type="application/json">{"updatedAt":1795983133392,"activeTab":"sorteador","baseQuotaCents":25,"roundNumber":1,"selectedGameId":"g1","games":[{"id":"g1","name":"Ponta Livre","rule":"1º e último número da linha sem marcar os 3 do meio","mult":1,"active":true},{"id":"g2","name":"Cachorro","rule":"5 pedras aleatórias na mesma grade (15 números)","mult":1,"active":true},{"id":"g3","name":"Coladinho","rule":"2 números lado a lado na horizontal (sem espaço cinza)","mult":1,"active":true},{"id":"g4","name":"Terno","rule":"3 números na mesma linha","mult":1,"active":true},{"id":"g5","name":"Quadra","rule":"4 números na mesma linha","mult":1,"active":true},{"id":"g6","name":"Quina","rule":"Todos os 5 números da mesma linha","mult":1,"active":true},{"id":"g7","name":"Cartão Cheio","rule":"Todos os 15 números de uma mesma grade","mult":2,"active":true}],"players":[{"id":"p1","name":"Adriana","cards":1,"active":true},{"id":"p2","name":"Anderson","cards":1,"active":true},{"id":"p3","name":"Andressa","cards":1,"active":true},{"id":"p4","name":"Caio","cards":1,"active":true},{"id":"p5","name":"Cesar","cards":1,"active":true},{"id":"p6","name":"Duda","cards":1,"active":true},{"id":"p7","name":"Gabriel","cards":1,"active":true},{"id":"p8","name":"Jorge","cards":1,"active":true},{"id":"p9","name":"Júnior","cards":1,"active":true},{"id":"p10","name":"Kadu","cards":1,"active":true},{"id":"p11","name":"Manuella","cards":1,"active":true},{"id":"p12","name":"Marcia","cards":1,"active":true},{"id":"p13","name":"Marianna","cards":1,"active":true},{"id":"p14","name":"Silvana","cards":1,"active":true},{"id":"p15","name":"Sophia","cards":1,"active":true}],"roundDrafts":{"g1":{"mult":1,"participants":{"p1":{"in":true,"cards":1},"p2":{"in":true,"cards":1},"p3":{"in":true,"cards":1},"p4":{"in":true,"cards":1},"p5":{"in":true,"cards":1},"p6":{"in":true,"cards":1},"p7":{"in":true,"cards":1},"p8":{"in":true,"cards":1},"p9":{"in":true,"cards":1},"p10":{"in":true,"cards":1},"p11":{"in":true,"cards":1},"p12":{"in":true,"cards":1},"p13":{"in":true,"cards":1},"p14":{"in":true,"cards":1},"p15":{"in":true,"cards":1}},"winners":[]}},"ledger":[],"paidTransfers":{},"draw":{"called":[],"seconds":4,"voiceOn":true,"beepOn":true,"rate":1,"voiceURI":"Microsoft Daniel - Portuguese (Brazil)"},"officialDeckVersion":1,"cardDeck":[{"number":1,"id":"A1-A2","block":"A","label":"A1 + A2","cards":[{"code":"A1","block":"A","index":1,"grid":[[null,null,22,33,null,55,64,71,null],[1,null,29,39,42,null,null,72,null],[null,13,null,null,48,57,null,74,84]]},{"code":"A2","block":"A","index":2,"grid":[[2,10,null,null,null,51,63,null,85],[null,16,21,35,43,null,65,null,null],[3,17,28,null,null,56,null,70,null]]}]},{"number":2,"id":"A3-A4","block":"A","label":"A3 + A4","cards":[{"code":"A3","block":"A","index":3,"grid":[[4,12,24,null,47,null,null,78,null],[7,14,25,null,null,null,62,null,86],[null,15,null,34,null,50,69,79,null]]},{"code":"A4","block":"A","index":4,"grid":[[6,null,null,null,44,52,68,75,null],[null,null,20,32,49,null,null,76,82],[8,11,27,null,null,54,null,null,87]]}]},{"number":3,"id":"A5-A6","block":"A","label":"A5 + A6","cards":[{"code":"A5","block":"A","index":5,"grid":[[null,null,26,36,40,null,null,73,80],[9,null,null,37,45,53,null,null,81],[null,19,null,38,null,59,66,null,89]]},{"code":"A6","block":"A","index":6,"grid":[[null,null,23,30,41,null,60,null,83],[null,null,null,null,46,58,61,77,88],[5,18,null,31,null,null,67,null,90]]}]},{"number":4,"id":"B1-B2","block":"B","label":"B1 + B2","cards":[{"code":"B1","block":"B","index":1,"grid":[[4,null,null,33,41,null,60,null,85],[null,10,27,34,null,null,61,75,null],[null,11,29,null,null,56,65,null,88]]},{"code":"B2","block":"B","index":2,"grid":[[null,12,23,30,null,52,68,null,null],[5,null,26,31,null,null,null,70,87],[6,null,28,null,45,59,null,73,null]]}]},{"number":5,"id":"B3-B4","block":"B","label":"B3 + B4","cards":[{"code":"B3","block":"B","index":3,"grid":[[null,15,20,null,43,null,66,72,null],[8,18,null,null,null,55,null,74,83],[null,null,22,38,44,57,null,null,86]]},{"code":"B4","block":"B","index":4,"grid":[[1,null,21,null,null,51,62,null,80],[null,null,null,32,46,null,69,77,81],[2,13,null,null,49,54,null,78,null]]}]},{"number":6,"id":"B5-B6","block":"B","label":"B5 + B6","cards":[{"code":"B5","block":"B","index":5,"grid":[[null,16,null,null,40,53,null,79,82],[null,17,25,35,null,null,67,null,89],[3,19,null,39,null,58,null,null,90]]},{"code":"B6","block":"B","index":6,"grid":[[null,null,24,36,42,50,null,71,null],[7,null,null,37,47,null,63,null,84],[9,14,null,null,48,null,64,76,null]]}]},{"number":7,"id":"C1-C2","block":"C","label":"C1 + C2","cards":[{"code":"C1","block":"C","index":1,"grid":[[4,10,null,32,null,null,null,70,84],[9,null,22,null,null,58,64,null,85],[null,null,29,37,43,59,null,79,null]]},{"code":"C2","block":"C","index":2,"grid":[[null,17,23,34,null,52,null,71,null],[6,18,null,35,45,null,66,null,null],[null,null,null,39,47,null,67,73,90]]}]},{"number":8,"id":"C3-C4","block":"C","label":"C3 + C4","cards":[{"code":"C3","block":"C","index":3,"grid":[[null,12,null,null,44,55,61,75,null],[1,null,20,null,48,null,69,null,82],[7,14,24,30,null,null,null,77,null]]},{"code":"C4","block":"C","index":4,"grid":[[null,11,null,38,42,54,62,null,null],[2,null,25,null,46,null,65,null,87],[null,15,28,null,null,null,68,72,89]]}]},{"number":9,"id":"C5-C6","block":"C","label":"C5 + C6","cards":[{"code":"C5","block":"C","index":5,"grid":[[null,13,27,null,null,50,63,null,80],[null,null,null,33,49,53,null,78,81],[5,16,null,36,null,57,null,null,88]]},{"code":"C6","block":"C","index":6,"grid":[[3,19,null,null,40,null,null,74,83],[null,null,21,null,41,51,60,null,86],[8,null,26,31,null,56,null,76,null]]}]},{"number":10,"id":"D1-D2","block":"D","label":"D1 + D2","cards":[{"code":"D1","block":"D","index":1,"grid":[[null,13,null,32,40,null,67,78,null],[null,null,21,33,42,55,null,null,80],[6,18,24,null,49,null,69,null,null]]},{"code":"D2","block":"D","index":2,"grid":[[null,10,null,30,null,52,null,76,81],[3,null,null,34,44,null,63,null,87],[4,null,25,37,null,59,65,null,null]]}]},{"number":11,"id":"D3-D4","block":"D","label":"D3 + D4","cards":[{"code":"D3","block":"D","index":3,"grid":[[8,15,29,null,41,null,null,null,88],[9,null,null,null,45,50,64,70,null],[null,17,null,38,null,null,68,75,90]]},{"code":"D4","block":"D","index":4,"grid":[[null,11,null,35,null,54,null,72,86],[2,null,26,36,null,null,66,73,null],[null,null,27,null,43,58,null,77,89]]}]},{"number":12,"id":"D5-D6","block":"D","label":"D5 + D6","cards":[{"code":"D5","block":"D","index":5,"grid":[[5,14,null,31,46,null,null,null,82],[null,16,23,null,null,51,null,71,83],[7,null,null,null,48,53,60,79,null]]},{"code":"D6","block":"D","index":6,"grid":[[1,12,20,null,null,56,61,null,null],[null,null,22,39,47,57,null,null,84],[null,19,28,null,null,null,62,74,85]]}]},{"number":13,"id":"E1-E2","block":"E","label":"E1 + E2","cards":[{"code":"E1","block":"E","index":1,"grid":[[null,13,21,null,40,null,65,72,null],[1,null,24,null,45,51,null,75,null],[5,null,28,31,null,null,69,null,80]]},{"code":"E2","block":"E","index":2,"grid":[[null,null,null,30,41,null,61,74,81],[null,16,26,null,43,55,67,null,null],[4,19,null,35,null,57,null,null,87]]}]},{"number":14,"id":"E3-E4","block":"E","label":"E3 + E4","cards":[{"code":"E3","block":"E","index":3,"grid":[[6,10,null,null,47,null,null,77,85],[9,null,25,33,null,52,null,null,89],[null,12,null,36,null,53,68,null,90]]},{"code":"E4","block":"E","index":4,"grid":[[null,11,27,32,null,null,null,70,83],[null,14,null,34,46,null,63,79,null],[3,null,29,37,49,58,null,null,null]]}]},{"number":15,"id":"E5-E6","block":"E","label":"E5 + E6","cards":[{"code":"E5","block":"E","index":5,"grid":[[null,15,null,null,44,56,null,71,84],[2,null,null,39,null,59,62,null,86],[null,18,23,null,null,null,64,73,88]]},{"code":"E6","block":"E","index":6,"grid":[[7,17,null,null,null,50,60,76,null],[8,null,20,null,42,null,66,null,82],[null,null,22,38,48,54,null,78,null]]}]},{"number":16,"id":"F1-F2","block":"F","label":"F1 + F2","cards":[{"code":"F1","block":"F","index":1,"grid":[[3,null,null,null,null,54,60,71,80],[4,null,26,32,46,null,null,null,89],[9,16,null,35,49,null,68,null,null]]},{"code":"F2","block":"F","index":2,"grid":[[5,10,null,null,null,53,null,73,86],[null,13,23,38,null,58,65,null,null],[null,null,25,null,48,null,67,77,87]]}]},{"number":17,"id":"F3-F4","block":"F","label":"F3 + F4","cards":[{"code":"F3","block":"F","index":3,"grid":[[null,12,22,33,44,null,null,null,81],[null,null,null,39,null,52,62,76,85],[8,15,28,null,null,57,64,null,null]]},{"code":"F4","block":"F","index":4,"grid":[[null,14,null,30,40,null,69,70,null],[null,17,null,31,null,50,null,72,90],[2,null,20,null,45,56,null,78,null]]}]},{"number":18,"id":"F5-F6","block":"F","label":"F5 + F6","cards":[{"code":"F5","block":"F","index":5,"grid":[[null,null,null,37,41,51,null,75,82],[6,19,null,null,null,55,63,null,84],[7,null,27,null,47,null,null,79,88]]},{"code":"F6","block":"F","index":6,"grid":[[1,11,21,34,null,null,61,null,null],[null,null,24,36,42,59,66,null,null],[null,18,29,null,43,null,null,74,83]]}]},{"number":19,"id":"G1-G2","block":"G","label":"G1 + G2","cards":[{"code":"G1","block":"G","index":1,"grid":[[null,11,null,null,40,57,60,null,86],[null,null,24,30,null,58,null,70,90],[7,17,27,null,null,null,62,72,null]]},{"code":"G2","block":"G","index":2,"grid":[[null,15,21,33,null,50,61,null,null],[null,16,null,38,null,null,63,71,83],[6,18,null,null,44,59,68,null,null]]}]},{"number":20,"id":"G3-G4","block":"G","label":"G3 + G4","cards":[{"code":"G3","block":"G","index":3,"grid":[[1,null,null,null,42,51,65,73,null],[2,13,23,null,49,null,null,null,81],[5,null,26,35,null,null,null,78,84]]},{"code":"G4","block":"G","index":4,"grid":[[3,null,null,34,41,null,null,76,80],[null,12,20,39,48,null,64,null,null],[null,14,22,null,null,53,null,77,82]]}]},{"number":21,"id":"G5-G6","block":"G","label":"G5 + G6","cards":[{"code":"G5","block":"G","index":5,"grid":[[null,null,25,31,45,null,69,null,85],[4,10,28,36,null,null,null,null,88],[null,null,null,37,46,54,null,75,89]]},{"code":"G6","block":"G","index":6,"grid":[[null,null,29,null,null,52,66,74,87],[8,19,null,null,43,55,null,79,null],[9,null,null,32,47,56,67,null,null]]}]},{"number":22,"id":"H1-H2","block":"H","label":"H1 + H2","cards":[{"code":"H1","block":"H","index":1,"grid":[[null,13,null,32,43,null,60,null,88],[7,14,23,null,47,null,67,null,null],[null,18,25,null,null,57,68,73,null]]},{"code":"H2","block":"H","index":2,"grid":[[null,12,21,31,null,null,64,null,84],[8,null,26,36,null,53,null,null,86],[null,null,null,38,46,58,null,72,87]]}]},{"number":23,"id":"H3-H4","block":"H","label":"H3 + H4","cards":[{"code":"H3","block":"H","index":3,"grid":[[null,10,null,33,null,50,69,null,80],[5,15,27,null,null,52,null,null,83],[9,null,null,35,49,null,null,70,85]]},{"code":"H4","block":"H","index":4,"grid":[[1,null,20,30,42,null,null,77,null],[4,17,null,null,null,51,61,78,null],[6,null,24,null,null,55,63,null,90]]}]},{"number":24,"id":"H5-H6","block":"H","label":"H5 + H6","cards":[{"code":"H5","block":"H","index":5,"grid":[[null,11,null,37,40,null,62,null,81],[3,null,null,39,41,null,null,76,89],[null,null,22,null,44,56,65,79,null]]},{"code":"H6","block":"H","index":6,"grid":[[null,16,28,null,null,54,null,71,82],[null,19,null,null,45,59,66,74,null],[2,null,29,34,48,null,null,75,null]]}]},{"number":25,"id":"I1-I2","block":"I","label":"I1 + I2","cards":[{"code":"I1","block":"I","index":1,"grid":[[4,13,null,null,44,51,null,null,80],[8,14,27,null,null,null,65,null,82],[null,17,null,31,null,57,null,76,89]]},{"code":"I2","block":"I","index":2,"grid":[[null,12,21,35,null,52,null,null,86],[null,null,23,36,46,null,60,78,null],[2,19,null,null,null,54,63,79,null]]}]},{"number":26,"id":"I3-I4","block":"I","label":"I3 + I4","cards":[{"code":"I3","block":"I","index":3,"grid":[[3,null,null,null,null,53,61,70,84],[null,null,null,30,42,null,66,77,85],[6,18,29,34,null,null,69,null,null]]},{"code":"I4","block":"I","index":4,"grid":[[1,null,22,37,40,50,null,null,null],[9,null,null,null,null,55,62,73,81],[null,15,26,null,47,null,68,75,null]]}]},{"number":27,"id":"I5-I6","block":"I","label":"I5 + I6","cards":[{"code":"I5","block":"I","index":5,"grid":[[null,null,null,33,41,56,67,null,83],[null,null,28,null,45,58,null,72,87],[5,10,null,39,49,null,null,null,88]]},{"code":"I6","block":"I","index":6,"grid":[[null,null,20,32,43,null,64,null,90],[null,11,24,null,48,59,null,71,null],[7,16,25,38,null,null,null,74,null]]}]},{"number":28,"id":"J1-J2","block":"J","label":"J1 + J2","cards":[{"code":"J1","block":"J","index":1,"grid":[[4,null,null,33,41,null,67,74,null],[null,15,23,39,null,52,68,null,null],[null,null,27,null,42,59,null,78,85]]},{"code":"J2","block":"J","index":2,"grid":[[9,13,null,null,null,50,null,70,89],[null,14,null,36,40,51,60,null,null],[null,null,20,37,null,55,69,75,null]]}]},{"number":29,"id":"J3-J4","block":"J","label":"J3 + J4","cards":[{"code":"J3","block":"J","index":3,"grid":[[null,11,21,null,46,null,62,null,80],[5,19,null,null,47,null,null,71,81],[8,null,29,35,null,57,null,null,90]]},{"code":"J4","block":"J","index":4,"grid":[[null,null,null,32,44,null,64,76,82],[1,null,24,38,45,56,null,null,null],[2,17,28,null,null,null,65,null,83]]}]},{"number":30,"id":"J5-J6","block":"J","label":"J5 + J6","cards":[{"code":"J5","block":"J","index":5,"grid":[[3,10,null,null,null,null,63,72,86],[null,16,25,30,49,null,null,null,87],[6,null,null,31,null,54,null,79,88]]},{"code":"J6","block":"J","index":6,"grid":[[null,12,22,null,43,null,61,null,84],[7,18,26,null,null,53,null,73,null],[null,null,null,34,48,58,66,77,null]]}]},{"number":31,"id":"K1-K2","block":"K","label":"K1 + K2","cards":[{"code":"K1","block":"K","index":1,"grid":[[null,null,null,34,40,51,62,72,null],[null,12,null,null,41,58,69,null,84],[2,null,21,null,47,null,null,77,87]]},{"code":"K2","block":"K","index":2,"grid":[[8,15,26,null,42,null,60,null,null],[null,18,null,null,44,52,null,73,82],[null,null,28,38,null,null,68,76,85]]}]},{"number":32,"id":"K3-K4","block":"K","label":"K3 + K4","cards":[{"code":"K3","block":"K","index":3,"grid":[[null,null,24,32,43,null,null,79,80],[6,14,null,35,null,null,64,null,81],[null,16,25,null,49,59,66,null,null]]},{"code":"K4","block":"K","index":4,"grid":[[null,13,20,null,45,55,null,70,null],[4,null,23,37,null,56,null,74,null],[9,null,29,null,null,null,67,75,88]]}]},{"number":33,"id":"K5-K6","block":"K","label":"K5 + K6","cards":[{"code":"K5","block":"K","index":5,"grid":[[1,null,null,30,null,53,null,71,83],[5,null,null,null,46,54,61,null,86],[null,19,22,33,null,null,63,null,90]]},{"code":"K6","block":"K","index":6,"grid":[[3,10,27,31,null,null,null,null,89],[7,11,null,36,null,50,65,null,null],[null,17,null,39,48,57,null,78,null]]}]},{"number":34,"id":"L1-L2","block":"L","label":"L1 + L2","cards":[{"code":"L1","block":"L","index":1,"grid":[[5,10,20,37,null,null,null,75,null],[7,null,23,null,40,50,64,null,null],[null,null,null,38,null,58,65,78,81]]},{"code":"L2","block":"L","index":2,"grid":[[null,null,22,null,null,51,60,74,84],[4,null,27,34,48,null,61,null,null],[null,15,28,39,null,55,null,null,87]]}]},{"number":35,"id":"L3-L4","block":"L","label":"L3 + L4","cards":[{"code":"L3","block":"L","index":3,"grid":[[1,18,null,33,null,null,67,76,null],[8,null,null,null,41,null,68,77,90],[null,19,24,null,43,52,69,null,null]]},{"code":"L4","block":"L","index":4,"grid":[[null,null,null,31,null,54,62,71,80],[3,13,null,36,47,56,null,null,null],[6,16,26,null,null,57,null,null,85]]}]},{"number":36,"id":"L5-L6","block":"L","label":"L5 + L6","cards":[{"code":"L5","block":"L","index":5,"grid":[[null,12,null,null,42,53,null,72,82],[2,null,25,null,45,null,63,null,83],[null,null,29,30,46,null,null,79,89]]},{"code":"L6","block":"L","index":6,"grid":[[9,11,null,null,null,null,66,70,86],[null,14,null,32,44,59,null,null,88],[null,17,21,35,49,null,null,73,null]]}]},{"number":37,"id":"M1-M2","block":"M","label":"M1 + M2","cards":[{"code":"M1","block":"M","index":1,"grid":[[null,16,27,31,null,53,62,null,null],[null,null,null,34,43,54,null,72,80],[1,18,28,null,47,null,null,null,90]]},{"code":"M2","block":"M","index":2,"grid":[[null,null,20,30,null,52,null,70,87],[5,null,null,null,41,null,63,74,88],[7,19,null,36,45,57,null,null,null]]}]},{"number":38,"id":"M3-M4","block":"M","label":"M3 + M4","cards":[{"code":"M3","block":"M","index":3,"grid":[[null,10,23,null,40,null,60,76,null],[3,17,null,32,42,55,null,null,null],[8,null,29,35,null,null,68,null,81]]},{"code":"M4","block":"M","index":4,"grid":[[null,null,21,null,49,null,64,71,85],[null,13,22,38,null,58,69,null,null],[6,15,26,null,null,59,null,75,null]]}]},{"number":39,"id":"M5-M6","block":"M","label":"M5 + M6","cards":[{"code":"M5","block":"M","index":5,"grid":[[4,null,null,33,48,50,null,77,null],[null,12,null,39,null,null,66,79,83],[9,null,25,null,null,56,67,null,84]]},{"code":"M6","block":"M","index":6,"grid":[[null,11,24,37,44,null,null,null,82],[2,14,null,null,null,null,61,73,86],[null,null,null,null,46,51,65,78,89]]}]},{"number":40,"id":"N1-N2","block":"N","label":"N1 + N2","cards":[{"code":"N1","block":"N","index":1,"grid":[[1,null,20,36,null,null,64,70,null],[9,16,25,null,null,null,null,71,88],[null,null,27,null,42,53,69,79,null]]},{"code":"N2","block":"N","index":2,"grid":[[null,10,null,32,43,null,65,null,84],[null,11,23,null,47,59,66,null,null],[7,13,26,37,null,null,null,78,null]]}]},{"number":41,"id":"N3-N4","block":"N","label":"N3 + N4","cards":[{"code":"N3","block":"N","index":3,"grid":[[null,12,21,null,null,null,60,72,86],[2,15,null,null,41,54,null,75,null],[6,null,null,34,46,null,67,null,89]]},{"code":"N4","block":"N","index":4,"grid":[[null,null,null,35,44,51,null,73,81],[4,null,24,39,null,null,63,null,83],[null,18,28,null,49,null,null,74,90]]}]},{"number":42,"id":"N5-N6","block":"N","label":"N5 + N6","cards":[{"code":"N5","block":"N","index":5,"grid":[[8,null,null,33,null,56,62,null,80],[null,null,29,null,45,57,68,null,82],[null,17,null,38,null,58,null,77,87]]},{"code":"N6","block":"N","index":6,"grid":[[3,14,null,30,null,50,61,null,null],[null,19,null,31,40,52,null,null,85],[5,null,22,null,48,55,null,76,null]]}]},{"number":43,"id":"O1-O2","block":"O","label":"O1 + O2","cards":[{"code":"O1","block":"O","index":1,"grid":[[4,17,null,null,47,null,60,null,86],[null,null,20,34,48,null,65,72,null],[8,null,23,37,null,55,68,null,null]]},{"code":"O2","block":"O","index":2,"grid":[[2,10,null,null,41,null,62,null,83],[9,18,21,30,null,51,null,null,null],[null,null,null,33,42,54,null,70,88]]}]},{"number":44,"id":"O3-O4","block":"O","label":"O3 + O4","cards":[{"code":"O3","block":"O","index":3,"grid":[[null,14,null,36,null,null,67,73,81],[5,15,null,null,null,50,null,76,84],[null,null,28,39,45,null,null,77,85]]},{"code":"O4","block":"O","index":4,"grid":[[null,11,25,null,43,null,61,null,80],[null,null,null,31,null,58,69,78,87],[7,13,26,null,null,59,null,79,null]]}]},{"number":45,"id":"O5-O6","block":"O","label":"O5 + O6","cards":[{"code":"O5","block":"O","index":5,"grid":[[null,12,24,null,40,null,63,null,82],[null,null,null,32,44,57,null,74,90],[6,null,27,null,49,null,66,75,null]]},{"code":"O6","block":"O","index":6,"grid":[[null,16,22,null,46,52,64,null,null],[1,19,null,35,null,53,null,71,null],[3,null,29,38,null,56,null,null,89]]}]},{"number":46,"id":"P1-P2","block":"P","label":"P1 + P2","cards":[{"code":"P1","block":"P","index":1,"grid":[[3,null,24,null,null,51,null,75,83],[null,12,null,33,49,56,null,77,null],[9,15,null,39,null,null,63,78,null]]},{"code":"P2","block":"P","index":2,"grid":[[null,16,null,30,null,null,60,71,81],[null,null,22,null,42,59,67,null,82],[1,18,null,null,44,null,null,76,87]]}]},{"number":47,"id":"P3-P4","block":"P","label":"P3 + P4","cards":[{"code":"P3","block":"P","index":3,"grid":[[null,null,null,31,41,null,68,70,80],[null,10,28,null,43,54,null,null,84],[6,null,29,34,null,55,null,72,null]]},{"code":"P4","block":"P","index":4,"grid":[[7,null,20,null,null,52,61,73,null],[null,14,25,null,45,58,null,null,85],[8,19,null,32,47,null,66,null,null]]}]},{"number":48,"id":"P5-P6","block":"P","label":"P5 + P6","cards":[{"code":"P5","block":"P","index":5,"grid":[[null,13,21,35,null,null,65,null,88],[5,17,23,38,null,50,null,null,null],[null,null,26,null,48,53,69,79,null]]},{"code":"P6","block":"P","index":6,"grid":[[null,11,null,36,null,57,62,null,86],[2,null,27,37,40,null,null,null,89],[4,null,null,null,46,null,64,74,90]]}]},{"number":49,"id":"Q1-Q2","block":"Q","label":"Q1 + Q2","cards":[{"code":"Q1","block":"Q","index":1,"grid":[[8,10,25,null,null,52,null,null,85],[null,null,26,39,40,null,61,null,87],[null,16,27,null,44,null,null,74,90]]},{"code":"Q2","block":"Q","index":2,"grid":[[null,11,null,34,43,null,67,null,88],[5,null,20,null,45,53,68,null,null],[7,17,null,36,null,57,null,77,null]]}]},{"number":50,"id":"Q3-Q4","block":"Q","label":"Q3 + Q4","cards":[{"code":"Q3","block":"Q","index":3,"grid":[[null,null,24,37,41,50,null,null,81],[2,18,null,null,47,54,69,null,null],[9,null,28,null,null,55,null,79,84]]},{"code":"Q4","block":"Q","index":4,"grid":[[null,null,21,null,42,56,63,71,null],[null,13,null,null,46,null,64,72,82],[3,15,null,31,null,null,66,73,null]]}]},{"number":51,"id":"Q5-Q6","block":"Q","label":"Q5 + Q6","cards":[{"code":"Q5","block":"Q","index":5,"grid":[[1,null,null,33,48,null,62,null,83],[6,null,23,35,null,null,null,70,86],[null,12,null,38,null,51,65,null,89]]},{"code":"Q6","block":"Q","index":6,"grid":[[4,14,22,null,null,58,null,75,null],[null,19,null,30,null,59,null,76,80],[null,null,29,32,49,null,60,78,null]]}]},{"number":52,"id":"R1-R2","block":"R","label":"R1 + R2","cards":[{"code":"R1","block":"R","index":1,"grid":[[5,10,null,null,null,53,null,79,81],[null,14,null,36,40,54,63,null,null],[null,16,28,null,null,55,69,null,86]]},{"code":"R2","block":"R","index":2,"grid":[[1,null,24,null,null,50,64,78,null],[null,17,27,31,41,null,66,null,null],[9,null,29,null,44,57,null,null,82]]}]},{"number":53,"id":"R3-R4","block":"R","label":"R3 + R4","cards":[{"code":"R3","block":"R","index":3,"grid":[[7,13,null,33,null,null,null,71,80],[null,null,null,null,45,52,68,73,84],[null,18,21,34,48,null,null,null,88]]},{"code":"R4","block":"R","index":4,"grid":[[4,11,25,null,null,null,null,72,85],[null,null,null,32,42,51,null,74,87],[6,null,null,37,null,56,65,null,90]]}]},{"number":54,"id":"R5-R6","block":"R","label":"R5 + R6","cards":[{"code":"R5","block":"R","index":5,"grid":[[2,null,null,35,null,58,61,null,83],[8,12,null,38,49,null,62,null,null],[null,19,20,39,null,null,67,75,null]]},{"code":"R6","block":"R","index":6,"grid":[[null,15,22,30,43,null,null,70,null],[3,null,23,null,46,null,null,76,89],[null,null,26,null,47,59,60,77,null]]}]},{"number":55,"id":"S1-S2","block":"S","label":"S1 + S2","cards":[{"code":"S1","block":"S","index":1,"grid":[[1,10,25,null,null,57,null,null,81],[null,18,null,31,49,null,63,null,83],[null,null,null,37,null,58,68,77,84]]},{"code":"S2","block":"S","index":2,"grid":[[null,null,20,null,42,null,61,71,80],[3,16,null,34,null,null,69,null,82],[null,19,23,null,null,56,null,72,85]]}]},{"number":56,"id":"S3-S4","block":"S","label":"S3 + S4","cards":[{"code":"S3","block":"S","index":3,"grid":[[5,12,null,30,null,null,null,74,88],[null,15,24,null,null,52,60,79,null],[6,null,null,32,41,53,66,null,null]]},{"code":"S4","block":"S","index":4,"grid":[[4,11,null,null,43,50,null,null,89],[8,null,null,39,44,51,62,null,null],[null,null,22,null,45,55,65,75,null]]}]},{"number":57,"id":"S5-S6","block":"S","label":"S5 + S6","cards":[{"code":"S5","block":"S","index":5,"grid":[[null,13,null,36,40,54,null,73,null],[null,14,26,38,null,null,64,76,null],[2,null,27,null,46,null,null,78,86]]},{"code":"S6","block":"S","index":6,"grid":[[null,17,21,null,47,null,67,null,87],[7,null,28,33,null,null,null,70,90],[9,null,29,35,48,59,null,null,null]]}]},{"number":58,"id":"T1-T2","block":"T","label":"T1 + T2","cards":[{"code":"T1","block":"T","index":1,"grid":[[1,19,21,null,null,null,64,73,null],[null,null,23,32,48,null,68,78,null],[2,null,29,34,null,58,null,null,90]]},{"code":"T2","block":"T","index":2,"grid":[[null,null,26,null,44,null,65,70,85],[null,14,null,39,46,57,69,null,null],[9,null,null,null,47,59,null,76,87]]}]},{"number":59,"id":"T3-T4","block":"T","label":"T3 + T4","cards":[{"code":"T3","block":"T","index":3,"grid":[[3,16,20,null,null,null,66,null,84],[7,null,28,null,41,51,null,79,null],[null,17,null,35,49,55,null,null,86]]},{"code":"T4","block":"T","index":4,"grid":[[null,10,22,31,null,null,60,null,81],[4,11,null,null,null,53,67,75,null],[null,null,null,36,40,56,null,77,83]]}]},{"number":60,"id":"T5-T6","block":"T","label":"T5 + T6","cards":[{"code":"T5","block":"T","index":5,"grid":[[6,null,24,null,45,50,null,null,80],[8,18,null,33,null,null,62,null,89],[null,null,25,37,null,52,63,72,null]]},{"code":"T6","block":"T","index":6,"grid":[[null,12,null,30,42,54,null,71,null],[null,13,null,38,null,null,61,74,82],[5,15,27,null,43,null,null,null,88]]}]},{"number":61,"id":"U1-U2","block":"U","label":"U1 + U2","cards":[{"code":"U1","block":"U","index":1,"grid":[[null,17,22,null,41,56,null,70,null],[null,null,null,32,44,57,66,null,86],[4,null,23,36,null,null,null,79,90]]},{"code":"U2","block":"U","index":2,"grid":[[7,null,null,null,null,55,60,76,84],[null,16,null,31,45,null,68,78,null],[9,18,26,37,null,59,null,null,null]]}]},{"number":62,"id":"U3-U4","block":"U","label":"U3 + U4","cards":[{"code":"U3","block":"U","index":3,"grid":[[null,11,21,35,46,null,null,null,85],[3,13,25,null,null,50,null,72,null],[null,null,28,null,null,52,67,77,88]]},{"code":"U4","block":"U","index":4,"grid":[[null,15,null,null,47,51,63,74,null],[null,null,null,34,48,54,null,75,81],[2,null,29,null,49,null,64,null,89]]}]},{"number":63,"id":"U5-U6","block":"U","label":"U5 + U6","cards":[{"code":"U5","block":"U","index":5,"grid":[[1,10,20,null,42,null,61,null,null],[5,12,null,39,null,null,62,null,83],[8,null,27,null,null,53,69,73,null]]},{"code":"U6","block":"U","index":6,"grid":[[null,14,null,30,40,null,65,null,80],[null,19,24,33,null,58,null,null,82],[6,null,null,38,43,null,null,71,87]]}]},{"number":64,"id":"V1-V2","block":"V","label":"V1 + V2","cards":[{"code":"V1","block":"V","index":1,"grid":[[null,11,null,null,null,58,63,72,80],[3,null,29,31,null,null,null,75,81],[null,null,null,36,41,null,69,78,89]]},{"code":"V2","block":"V","index":2,"grid":[[5,17,null,34,44,null,null,null,82],[null,null,24,null,49,50,60,null,88],[8,null,27,35,null,59,null,76,null]]}]},{"number":65,"id":"V3-V4","block":"V","label":"V3 + V4","cards":[{"code":"V3","block":"V","index":3,"grid":[[null,null,20,32,42,null,66,73,null],[4,null,null,37,null,53,67,null,83],[7,16,22,null,47,null,null,null,87]]},{"code":"V4","block":"V","index":4,"grid":[[null,14,21,30,45,51,null,null,null],[null,18,null,null,46,55,64,null,90],[1,19,25,null,null,56,null,77,null]]}]},{"number":66,"id":"V5-V6","block":"V","label":"V5 + V6","cards":[{"code":"V5","block":"V","index":5,"grid":[[null,10,28,null,43,52,62,null,null],[null,null,null,38,48,54,null,79,84],[6,12,null,39,null,null,65,null,85]]},{"code":"V6","block":"V","index":6,"grid":[[null,13,23,null,null,57,null,70,86],[2,15,null,33,null,null,61,71,null],[9,null,26,null,40,null,68,74,null]]}]},{"number":67,"id":"W1-W2","block":"W","label":"W1 + W2","cards":[{"code":"W1","block":"W","index":1,"grid":[[1,12,null,35,44,null,null,null,85],[null,15,22,null,46,57,66,null,null],[2,null,23,36,null,59,null,71,null]]},{"code":"W2","block":"W","index":2,"grid":[[null,null,null,32,40,51,null,70,80],[null,11,null,34,49,null,63,null,87],[8,null,24,null,null,null,69,77,88]]}]},{"number":68,"id":"W3-W4","block":"W","label":"W3 + W4","cards":[{"code":"W3","block":"W","index":3,"grid":[[5,16,25,31,null,null,67,null,null],[7,19,null,null,41,53,null,76,null],[null,null,29,33,43,54,null,null,90]]},{"code":"W4","block":"W","index":4,"grid":[[4,null,20,null,null,null,61,73,82],[null,13,null,null,47,50,64,78,null],[6,null,null,30,null,52,68,null,83]]}]},{"number":69,"id":"W5-W6","block":"W","label":"W5 + W6","cards":[{"code":"W5","block":"W","index":5,"grid":[[null,14,21,39,45,null,null,72,null],[null,18,27,null,null,56,65,74,null],[3,null,28,null,48,58,null,null,84]]},{"code":"W6","block":"W","index":6,"grid":[[null,10,null,37,42,null,null,75,81],[9,null,null,38,null,null,60,79,86],[null,17,26,null,null,55,62,null,89]]}]},{"number":70,"id":"X1-X2","block":"X","label":"X1 + X2","cards":[{"code":"X1","block":"X","index":1,"grid":[[5,12,null,31,40,null,63,null,null],[8,null,null,35,44,55,null,null,80],[null,null,29,36,null,57,66,78,null]]},{"code":"X2","block":"X","index":2,"grid":[[null,null,26,null,null,58,61,71,84],[null,null,28,32,42,null,null,72,85],[2,14,null,null,46,null,null,75,89]]}]},{"number":71,"id":"X3-X4","block":"X","label":"X3 + X4","cards":[{"code":"X3","block":"X","index":3,"grid":[[3,11,21,null,43,null,68,null,null],[4,19,null,30,null,53,null,null,86],[null,null,23,33,49,null,null,70,90]]},{"code":"X4","block":"X","index":4,"grid":[[null,null,20,34,null,51,null,76,87],[null,13,27,null,null,56,60,79,null],[9,15,null,null,45,59,null,null,88]]}]},{"number":72,"id":"X5-X6","block":"X","label":"X5 + X6","cards":[{"code":"X5","block":"X","index":5,"grid":[[null,16,null,37,47,52,null,null,81],[6,17,24,null,48,null,67,null,null],[null,18,25,38,null,null,69,77,null]]},{"code":"X6","block":"X","index":6,"grid":[[1,null,22,null,null,50,62,null,82],[7,null,null,null,41,54,64,73,null],[null,10,null,39,null,null,65,74,83]]}]},{"number":73,"id":"Y1-Y2","block":"Y","label":"Y1 + Y2","cards":[{"code":"Y1","block":"Y","index":1,"grid":[[null,null,20,32,41,53,null,null,84],[null,10,22,null,null,null,61,72,89],[9,null,24,null,47,null,69,74,null]]},{"code":"Y2","block":"Y","index":2,"grid":[[4,null,null,31,44,null,64,null,80],[null,15,25,34,null,null,null,73,81],[null,16,null,35,null,56,68,null,86]]}]},{"number":74,"id":"Y3-Y4","block":"Y","label":"Y3 + Y4","cards":[{"code":"Y3","block":"Y","index":3,"grid":[[null,null,null,30,43,55,null,71,83],[7,14,null,null,46,null,null,76,85],[null,19,29,38,null,null,62,null,87]]},{"code":"Y4","block":"Y","index":4,"grid":[[null,13,null,null,45,50,63,null,88],[2,null,26,33,null,54,65,null,null],[3,null,null,null,49,57,67,79,null]]}]},{"number":75,"id":"Y5-Y6","block":"Y","label":"Y5 + Y6","cards":[{"code":"Y5","block":"Y","index":5,"grid":[[5,null,21,null,null,58,66,75,null],[6,18,23,37,null,null,null,null,82],[8,null,null,39,42,59,null,77,null]]},{"code":"Y6","block":"Y","index":6,"grid":[[null,11,27,36,40,null,null,70,null],[1,12,null,null,null,51,null,78,90],[null,17,28,null,48,52,60,null,null]]}]},{"number":76,"id":"Z1-Z2","block":"Z","label":"Z1 + Z2","cards":[{"code":"Z1","block":"Z","index":1,"grid":[[null,16,21,39,null,null,61,72,null],[2,null,26,null,null,55,62,null,81],[6,17,null,null,49,null,null,77,88]]},{"code":"Z2","block":"Z","index":2,"grid":[[1,null,28,34,null,58,null,null,83],[3,14,null,null,40,null,null,76,84],[5,null,29,null,null,59,64,78,null]]}]},{"number":77,"id":"Z3-Z4","block":"Z","label":"Z3 + Z4","cards":[{"code":"Z3","block":"Z","index":3,"grid":[[null,10,20,32,44,50,null,null,null],[null,18,22,null,null,53,null,71,85],[7,null,25,36,null,null,65,79,null]]},{"code":"Z4","block":"Z","index":4,"grid":[[9,11,null,33,42,null,60,null,null],[null,null,23,38,null,51,68,70,null],[null,15,null,null,null,52,69,75,87]]}]},{"number":78,"id":"Z5-Z6","block":"Z","label":"Z5 + Z6","cards":[{"code":"Z5","block":"Z","index":5,"grid":[[null,null,null,31,41,54,66,null,80],[null,null,24,35,47,null,null,73,82],[4,19,null,null,48,56,null,null,90]]},{"code":"Z6","block":"Z","index":6,"grid":[[null,12,27,30,43,null,null,null,86],[null,13,null,37,45,null,63,74,null],[8,null,null,null,46,57,67,null,89]]}]}],"cardOwners":{},"cardFilterLetter":"ALL","highlightCardHits":true,"onlineRoomCode":"","hostBaseUrl":""}</script></head>
+<script id="embedded-state" type="application/json">{"updatedAt":1795985317932,"activeTab":"sorteador","baseQuotaCents":25,"roundNumber":1,"selectedGameId":"g1","games":[{"id":"g1","name":"Ponta Livre","rule":"1º e último número da linha sem marcar os 3 do meio","mult":1,"active":true},{"id":"g2","name":"Cachorro","rule":"5 pedras aleatórias na mesma grade (15 números)","mult":1,"active":true},{"id":"g3","name":"Coladinho","rule":"2 números lado a lado na horizontal (sem espaço cinza)","mult":1,"active":true},{"id":"g4","name":"Terno","rule":"3 números na mesma linha","mult":1,"active":true},{"id":"g5","name":"Quadra","rule":"4 números na mesma linha","mult":1,"active":true},{"id":"g6","name":"Quina","rule":"Todos os 5 números da mesma linha","mult":1,"active":true},{"id":"g7","name":"Cartão Cheio","rule":"Todos os 15 números de uma mesma grade","mult":2,"active":true}],"players":[{"id":"p1","name":"Adriana","cards":1,"active":true},{"id":"p2","name":"Anderson","cards":1,"active":true},{"id":"p3","name":"Andressa","cards":1,"active":true},{"id":"p4","name":"Caio","cards":1,"active":true},{"id":"p5","name":"Cesar","cards":1,"active":true},{"id":"p6","name":"Duda","cards":1,"active":true},{"id":"p7","name":"Gabriel","cards":1,"active":true},{"id":"p8","name":"Jorge","cards":1,"active":true},{"id":"p9","name":"Júnior","cards":1,"active":true},{"id":"p10","name":"Kadu","cards":1,"active":true},{"id":"p11","name":"Manuella","cards":1,"active":true},{"id":"p12","name":"Marcia","cards":1,"active":true},{"id":"p13","name":"Marianna","cards":1,"active":true},{"id":"p14","name":"Silvana","cards":1,"active":true},{"id":"p15","name":"Sophia","cards":1,"active":true}],"roundDrafts":{"g1":{"mult":1,"participants":{"p1":{"in":true,"cards":1},"p2":{"in":true,"cards":1},"p3":{"in":true,"cards":1},"p4":{"in":true,"cards":1},"p5":{"in":true,"cards":1},"p6":{"in":true,"cards":1},"p7":{"in":true,"cards":1},"p8":{"in":true,"cards":1},"p9":{"in":true,"cards":1},"p10":{"in":true,"cards":1},"p11":{"in":true,"cards":1},"p12":{"in":true,"cards":1},"p13":{"in":true,"cards":1},"p14":{"in":true,"cards":1},"p15":{"in":true,"cards":1}},"winners":[]}},"ledger":[],"pendingTiebreaks":[],"paidTransfers":{},"draw":{"called":[],"seconds":4,"voiceOn":true,"beepOn":true,"rate":1,"voiceURI":"Microsoft Daniel - Portuguese (Brazil)"},"officialDeckVersion":1,"cardDeck":[{"number":1,"id":"A1-A2","block":"A","label":"A1 + A2","cards":[{"code":"A1","block":"A","index":1,"grid":[[null,null,22,33,null,55,64,71,null],[1,null,29,39,42,null,null,72,null],[null,13,null,null,48,57,null,74,84]]},{"code":"A2","block":"A","index":2,"grid":[[2,10,null,null,null,51,63,null,85],[null,16,21,35,43,null,65,null,null],[3,17,28,null,null,56,null,70,null]]}]},{"number":2,"id":"A3-A4","block":"A","label":"A3 + A4","cards":[{"code":"A3","block":"A","index":3,"grid":[[4,12,24,null,47,null,null,78,null],[7,14,25,null,null,null,62,null,86],[null,15,null,34,null,50,69,79,null]]},{"code":"A4","block":"A","index":4,"grid":[[6,null,null,null,44,52,68,75,null],[null,null,20,32,49,null,null,76,82],[8,11,27,null,null,54,null,null,87]]}]},{"number":3,"id":"A5-A6","block":"A","label":"A5 + A6","cards":[{"code":"A5","block":"A","index":5,"grid":[[null,null,26,36,40,null,null,73,80],[9,null,null,37,45,53,null,null,81],[null,19,null,38,null,59,66,null,89]]},{"code":"A6","block":"A","index":6,"grid":[[null,null,23,30,41,null,60,null,83],[null,null,null,null,46,58,61,77,88],[5,18,null,31,null,null,67,null,90]]}]},{"number":4,"id":"B1-B2","block":"B","label":"B1 + B2","cards":[{"code":"B1","block":"B","index":1,"grid":[[4,null,null,33,41,null,60,null,85],[null,10,27,34,null,null,61,75,null],[null,11,29,null,null,56,65,null,88]]},{"code":"B2","block":"B","index":2,"grid":[[null,12,23,30,null,52,68,null,null],[5,null,26,31,null,null,null,70,87],[6,null,28,null,45,59,null,73,null]]}]},{"number":5,"id":"B3-B4","block":"B","label":"B3 + B4","cards":[{"code":"B3","block":"B","index":3,"grid":[[null,15,20,null,43,null,66,72,null],[8,18,null,null,null,55,null,74,83],[null,null,22,38,44,57,null,null,86]]},{"code":"B4","block":"B","index":4,"grid":[[1,null,21,null,null,51,62,null,80],[null,null,null,32,46,null,69,77,81],[2,13,null,null,49,54,null,78,null]]}]},{"number":6,"id":"B5-B6","block":"B","label":"B5 + B6","cards":[{"code":"B5","block":"B","index":5,"grid":[[null,16,null,null,40,53,null,79,82],[null,17,25,35,null,null,67,null,89],[3,19,null,39,null,58,null,null,90]]},{"code":"B6","block":"B","index":6,"grid":[[null,null,24,36,42,50,null,71,null],[7,null,null,37,47,null,63,null,84],[9,14,null,null,48,null,64,76,null]]}]},{"number":7,"id":"C1-C2","block":"C","label":"C1 + C2","cards":[{"code":"C1","block":"C","index":1,"grid":[[4,10,null,32,null,null,null,70,84],[9,null,22,null,null,58,64,null,85],[null,null,29,37,43,59,null,79,null]]},{"code":"C2","block":"C","index":2,"grid":[[null,17,23,34,null,52,null,71,null],[6,18,null,35,45,null,66,null,null],[null,null,null,39,47,null,67,73,90]]}]},{"number":8,"id":"C3-C4","block":"C","label":"C3 + C4","cards":[{"code":"C3","block":"C","index":3,"grid":[[null,12,null,null,44,55,61,75,null],[1,null,20,null,48,null,69,null,82],[7,14,24,30,null,null,null,77,null]]},{"code":"C4","block":"C","index":4,"grid":[[null,11,null,38,42,54,62,null,null],[2,null,25,null,46,null,65,null,87],[null,15,28,null,null,null,68,72,89]]}]},{"number":9,"id":"C5-C6","block":"C","label":"C5 + C6","cards":[{"code":"C5","block":"C","index":5,"grid":[[null,13,27,null,null,50,63,null,80],[null,null,null,33,49,53,null,78,81],[5,16,null,36,null,57,null,null,88]]},{"code":"C6","block":"C","index":6,"grid":[[3,19,null,null,40,null,null,74,83],[null,null,21,null,41,51,60,null,86],[8,null,26,31,null,56,null,76,null]]}]},{"number":10,"id":"D1-D2","block":"D","label":"D1 + D2","cards":[{"code":"D1","block":"D","index":1,"grid":[[null,13,null,32,40,null,67,78,null],[null,null,21,33,42,55,null,null,80],[6,18,24,null,49,null,69,null,null]]},{"code":"D2","block":"D","index":2,"grid":[[null,10,null,30,null,52,null,76,81],[3,null,null,34,44,null,63,null,87],[4,null,25,37,null,59,65,null,null]]}]},{"number":11,"id":"D3-D4","block":"D","label":"D3 + D4","cards":[{"code":"D3","block":"D","index":3,"grid":[[8,15,29,null,41,null,null,null,88],[9,null,null,null,45,50,64,70,null],[null,17,null,38,null,null,68,75,90]]},{"code":"D4","block":"D","index":4,"grid":[[null,11,null,35,null,54,null,72,86],[2,null,26,36,null,null,66,73,null],[null,null,27,null,43,58,null,77,89]]}]},{"number":12,"id":"D5-D6","block":"D","label":"D5 + D6","cards":[{"code":"D5","block":"D","index":5,"grid":[[5,14,null,31,46,null,null,null,82],[null,16,23,null,null,51,null,71,83],[7,null,null,null,48,53,60,79,null]]},{"code":"D6","block":"D","index":6,"grid":[[1,12,20,null,null,56,61,null,null],[null,null,22,39,47,57,null,null,84],[null,19,28,null,null,null,62,74,85]]}]},{"number":13,"id":"E1-E2","block":"E","label":"E1 + E2","cards":[{"code":"E1","block":"E","index":1,"grid":[[null,13,21,null,40,null,65,72,null],[1,null,24,null,45,51,null,75,null],[5,null,28,31,null,null,69,null,80]]},{"code":"E2","block":"E","index":2,"grid":[[null,null,null,30,41,null,61,74,81],[null,16,26,null,43,55,67,null,null],[4,19,null,35,null,57,null,null,87]]}]},{"number":14,"id":"E3-E4","block":"E","label":"E3 + E4","cards":[{"code":"E3","block":"E","index":3,"grid":[[6,10,null,null,47,null,null,77,85],[9,null,25,33,null,52,null,null,89],[null,12,null,36,null,53,68,null,90]]},{"code":"E4","block":"E","index":4,"grid":[[null,11,27,32,null,null,null,70,83],[null,14,null,34,46,null,63,79,null],[3,null,29,37,49,58,null,null,null]]}]},{"number":15,"id":"E5-E6","block":"E","label":"E5 + E6","cards":[{"code":"E5","block":"E","index":5,"grid":[[null,15,null,null,44,56,null,71,84],[2,null,null,39,null,59,62,null,86],[null,18,23,null,null,null,64,73,88]]},{"code":"E6","block":"E","index":6,"grid":[[7,17,null,null,null,50,60,76,null],[8,null,20,null,42,null,66,null,82],[null,null,22,38,48,54,null,78,null]]}]},{"number":16,"id":"F1-F2","block":"F","label":"F1 + F2","cards":[{"code":"F1","block":"F","index":1,"grid":[[3,null,null,null,null,54,60,71,80],[4,null,26,32,46,null,null,null,89],[9,16,null,35,49,null,68,null,null]]},{"code":"F2","block":"F","index":2,"grid":[[5,10,null,null,null,53,null,73,86],[null,13,23,38,null,58,65,null,null],[null,null,25,null,48,null,67,77,87]]}]},{"number":17,"id":"F3-F4","block":"F","label":"F3 + F4","cards":[{"code":"F3","block":"F","index":3,"grid":[[null,12,22,33,44,null,null,null,81],[null,null,null,39,null,52,62,76,85],[8,15,28,null,null,57,64,null,null]]},{"code":"F4","block":"F","index":4,"grid":[[null,14,null,30,40,null,69,70,null],[null,17,null,31,null,50,null,72,90],[2,null,20,null,45,56,null,78,null]]}]},{"number":18,"id":"F5-F6","block":"F","label":"F5 + F6","cards":[{"code":"F5","block":"F","index":5,"grid":[[null,null,null,37,41,51,null,75,82],[6,19,null,null,null,55,63,null,84],[7,null,27,null,47,null,null,79,88]]},{"code":"F6","block":"F","index":6,"grid":[[1,11,21,34,null,null,61,null,null],[null,null,24,36,42,59,66,null,null],[null,18,29,null,43,null,null,74,83]]}]},{"number":19,"id":"G1-G2","block":"G","label":"G1 + G2","cards":[{"code":"G1","block":"G","index":1,"grid":[[null,11,null,null,40,57,60,null,86],[null,null,24,30,null,58,null,70,90],[7,17,27,null,null,null,62,72,null]]},{"code":"G2","block":"G","index":2,"grid":[[null,15,21,33,null,50,61,null,null],[null,16,null,38,null,null,63,71,83],[6,18,null,null,44,59,68,null,null]]}]},{"number":20,"id":"G3-G4","block":"G","label":"G3 + G4","cards":[{"code":"G3","block":"G","index":3,"grid":[[1,null,null,null,42,51,65,73,null],[2,13,23,null,49,null,null,null,81],[5,null,26,35,null,null,null,78,84]]},{"code":"G4","block":"G","index":4,"grid":[[3,null,null,34,41,null,null,76,80],[null,12,20,39,48,null,64,null,null],[null,14,22,null,null,53,null,77,82]]}]},{"number":21,"id":"G5-G6","block":"G","label":"G5 + G6","cards":[{"code":"G5","block":"G","index":5,"grid":[[null,null,25,31,45,null,69,null,85],[4,10,28,36,null,null,null,null,88],[null,null,null,37,46,54,null,75,89]]},{"code":"G6","block":"G","index":6,"grid":[[null,null,29,null,null,52,66,74,87],[8,19,null,null,43,55,null,79,null],[9,null,null,32,47,56,67,null,null]]}]},{"number":22,"id":"H1-H2","block":"H","label":"H1 + H2","cards":[{"code":"H1","block":"H","index":1,"grid":[[null,13,null,32,43,null,60,null,88],[7,14,23,null,47,null,67,null,null],[null,18,25,null,null,57,68,73,null]]},{"code":"H2","block":"H","index":2,"grid":[[null,12,21,31,null,null,64,null,84],[8,null,26,36,null,53,null,null,86],[null,null,null,38,46,58,null,72,87]]}]},{"number":23,"id":"H3-H4","block":"H","label":"H3 + H4","cards":[{"code":"H3","block":"H","index":3,"grid":[[null,10,null,33,null,50,69,null,80],[5,15,27,null,null,52,null,null,83],[9,null,null,35,49,null,null,70,85]]},{"code":"H4","block":"H","index":4,"grid":[[1,null,20,30,42,null,null,77,null],[4,17,null,null,null,51,61,78,null],[6,null,24,null,null,55,63,null,90]]}]},{"number":24,"id":"H5-H6","block":"H","label":"H5 + H6","cards":[{"code":"H5","block":"H","index":5,"grid":[[null,11,null,37,40,null,62,null,81],[3,null,null,39,41,null,null,76,89],[null,null,22,null,44,56,65,79,null]]},{"code":"H6","block":"H","index":6,"grid":[[null,16,28,null,null,54,null,71,82],[null,19,null,null,45,59,66,74,null],[2,null,29,34,48,null,null,75,null]]}]},{"number":25,"id":"I1-I2","block":"I","label":"I1 + I2","cards":[{"code":"I1","block":"I","index":1,"grid":[[4,13,null,null,44,51,null,null,80],[8,14,27,null,null,null,65,null,82],[null,17,null,31,null,57,null,76,89]]},{"code":"I2","block":"I","index":2,"grid":[[null,12,21,35,null,52,null,null,86],[null,null,23,36,46,null,60,78,null],[2,19,null,null,null,54,63,79,null]]}]},{"number":26,"id":"I3-I4","block":"I","label":"I3 + I4","cards":[{"code":"I3","block":"I","index":3,"grid":[[3,null,null,null,null,53,61,70,84],[null,null,null,30,42,null,66,77,85],[6,18,29,34,null,null,69,null,null]]},{"code":"I4","block":"I","index":4,"grid":[[1,null,22,37,40,50,null,null,null],[9,null,null,null,null,55,62,73,81],[null,15,26,null,47,null,68,75,null]]}]},{"number":27,"id":"I5-I6","block":"I","label":"I5 + I6","cards":[{"code":"I5","block":"I","index":5,"grid":[[null,null,null,33,41,56,67,null,83],[null,null,28,null,45,58,null,72,87],[5,10,null,39,49,null,null,null,88]]},{"code":"I6","block":"I","index":6,"grid":[[null,null,20,32,43,null,64,null,90],[null,11,24,null,48,59,null,71,null],[7,16,25,38,null,null,null,74,null]]}]},{"number":28,"id":"J1-J2","block":"J","label":"J1 + J2","cards":[{"code":"J1","block":"J","index":1,"grid":[[4,null,null,33,41,null,67,74,null],[null,15,23,39,null,52,68,null,null],[null,null,27,null,42,59,null,78,85]]},{"code":"J2","block":"J","index":2,"grid":[[9,13,null,null,null,50,null,70,89],[null,14,null,36,40,51,60,null,null],[null,null,20,37,null,55,69,75,null]]}]},{"number":29,"id":"J3-J4","block":"J","label":"J3 + J4","cards":[{"code":"J3","block":"J","index":3,"grid":[[null,11,21,null,46,null,62,null,80],[5,19,null,null,47,null,null,71,81],[8,null,29,35,null,57,null,null,90]]},{"code":"J4","block":"J","index":4,"grid":[[null,null,null,32,44,null,64,76,82],[1,null,24,38,45,56,null,null,null],[2,17,28,null,null,null,65,null,83]]}]},{"number":30,"id":"J5-J6","block":"J","label":"J5 + J6","cards":[{"code":"J5","block":"J","index":5,"grid":[[3,10,null,null,null,null,63,72,86],[null,16,25,30,49,null,null,null,87],[6,null,null,31,null,54,null,79,88]]},{"code":"J6","block":"J","index":6,"grid":[[null,12,22,null,43,null,61,null,84],[7,18,26,null,null,53,null,73,null],[null,null,null,34,48,58,66,77,null]]}]},{"number":31,"id":"K1-K2","block":"K","label":"K1 + K2","cards":[{"code":"K1","block":"K","index":1,"grid":[[null,null,null,34,40,51,62,72,null],[null,12,null,null,41,58,69,null,84],[2,null,21,null,47,null,null,77,87]]},{"code":"K2","block":"K","index":2,"grid":[[8,15,26,null,42,null,60,null,null],[null,18,null,null,44,52,null,73,82],[null,null,28,38,null,null,68,76,85]]}]},{"number":32,"id":"K3-K4","block":"K","label":"K3 + K4","cards":[{"code":"K3","block":"K","index":3,"grid":[[null,null,24,32,43,null,null,79,80],[6,14,null,35,null,null,64,null,81],[null,16,25,null,49,59,66,null,null]]},{"code":"K4","block":"K","index":4,"grid":[[null,13,20,null,45,55,null,70,null],[4,null,23,37,null,56,null,74,null],[9,null,29,null,null,null,67,75,88]]}]},{"number":33,"id":"K5-K6","block":"K","label":"K5 + K6","cards":[{"code":"K5","block":"K","index":5,"grid":[[1,null,null,30,null,53,null,71,83],[5,null,null,null,46,54,61,null,86],[null,19,22,33,null,null,63,null,90]]},{"code":"K6","block":"K","index":6,"grid":[[3,10,27,31,null,null,null,null,89],[7,11,null,36,null,50,65,null,null],[null,17,null,39,48,57,null,78,null]]}]},{"number":34,"id":"L1-L2","block":"L","label":"L1 + L2","cards":[{"code":"L1","block":"L","index":1,"grid":[[5,10,20,37,null,null,null,75,null],[7,null,23,null,40,50,64,null,null],[null,null,null,38,null,58,65,78,81]]},{"code":"L2","block":"L","index":2,"grid":[[null,null,22,null,null,51,60,74,84],[4,null,27,34,48,null,61,null,null],[null,15,28,39,null,55,null,null,87]]}]},{"number":35,"id":"L3-L4","block":"L","label":"L3 + L4","cards":[{"code":"L3","block":"L","index":3,"grid":[[1,18,null,33,null,null,67,76,null],[8,null,null,null,41,null,68,77,90],[null,19,24,null,43,52,69,null,null]]},{"code":"L4","block":"L","index":4,"grid":[[null,null,null,31,null,54,62,71,80],[3,13,null,36,47,56,null,null,null],[6,16,26,null,null,57,null,null,85]]}]},{"number":36,"id":"L5-L6","block":"L","label":"L5 + L6","cards":[{"code":"L5","block":"L","index":5,"grid":[[null,12,null,null,42,53,null,72,82],[2,null,25,null,45,null,63,null,83],[null,null,29,30,46,null,null,79,89]]},{"code":"L6","block":"L","index":6,"grid":[[9,11,null,null,null,null,66,70,86],[null,14,null,32,44,59,null,null,88],[null,17,21,35,49,null,null,73,null]]}]},{"number":37,"id":"M1-M2","block":"M","label":"M1 + M2","cards":[{"code":"M1","block":"M","index":1,"grid":[[null,16,27,31,null,53,62,null,null],[null,null,null,34,43,54,null,72,80],[1,18,28,null,47,null,null,null,90]]},{"code":"M2","block":"M","index":2,"grid":[[null,null,20,30,null,52,null,70,87],[5,null,null,null,41,null,63,74,88],[7,19,null,36,45,57,null,null,null]]}]},{"number":38,"id":"M3-M4","block":"M","label":"M3 + M4","cards":[{"code":"M3","block":"M","index":3,"grid":[[null,10,23,null,40,null,60,76,null],[3,17,null,32,42,55,null,null,null],[8,null,29,35,null,null,68,null,81]]},{"code":"M4","block":"M","index":4,"grid":[[null,null,21,null,49,null,64,71,85],[null,13,22,38,null,58,69,null,null],[6,15,26,null,null,59,null,75,null]]}]},{"number":39,"id":"M5-M6","block":"M","label":"M5 + M6","cards":[{"code":"M5","block":"M","index":5,"grid":[[4,null,null,33,48,50,null,77,null],[null,12,null,39,null,null,66,79,83],[9,null,25,null,null,56,67,null,84]]},{"code":"M6","block":"M","index":6,"grid":[[null,11,24,37,44,null,null,null,82],[2,14,null,null,null,null,61,73,86],[null,null,null,null,46,51,65,78,89]]}]},{"number":40,"id":"N1-N2","block":"N","label":"N1 + N2","cards":[{"code":"N1","block":"N","index":1,"grid":[[1,null,20,36,null,null,64,70,null],[9,16,25,null,null,null,null,71,88],[null,null,27,null,42,53,69,79,null]]},{"code":"N2","block":"N","index":2,"grid":[[null,10,null,32,43,null,65,null,84],[null,11,23,null,47,59,66,null,null],[7,13,26,37,null,null,null,78,null]]}]},{"number":41,"id":"N3-N4","block":"N","label":"N3 + N4","cards":[{"code":"N3","block":"N","index":3,"grid":[[null,12,21,null,null,null,60,72,86],[2,15,null,null,41,54,null,75,null],[6,null,null,34,46,null,67,null,89]]},{"code":"N4","block":"N","index":4,"grid":[[null,null,null,35,44,51,null,73,81],[4,null,24,39,null,null,63,null,83],[null,18,28,null,49,null,null,74,90]]}]},{"number":42,"id":"N5-N6","block":"N","label":"N5 + N6","cards":[{"code":"N5","block":"N","index":5,"grid":[[8,null,null,33,null,56,62,null,80],[null,null,29,null,45,57,68,null,82],[null,17,null,38,null,58,null,77,87]]},{"code":"N6","block":"N","index":6,"grid":[[3,14,null,30,null,50,61,null,null],[null,19,null,31,40,52,null,null,85],[5,null,22,null,48,55,null,76,null]]}]},{"number":43,"id":"O1-O2","block":"O","label":"O1 + O2","cards":[{"code":"O1","block":"O","index":1,"grid":[[4,17,null,null,47,null,60,null,86],[null,null,20,34,48,null,65,72,null],[8,null,23,37,null,55,68,null,null]]},{"code":"O2","block":"O","index":2,"grid":[[2,10,null,null,41,null,62,null,83],[9,18,21,30,null,51,null,null,null],[null,null,null,33,42,54,null,70,88]]}]},{"number":44,"id":"O3-O4","block":"O","label":"O3 + O4","cards":[{"code":"O3","block":"O","index":3,"grid":[[null,14,null,36,null,null,67,73,81],[5,15,null,null,null,50,null,76,84],[null,null,28,39,45,null,null,77,85]]},{"code":"O4","block":"O","index":4,"grid":[[null,11,25,null,43,null,61,null,80],[null,null,null,31,null,58,69,78,87],[7,13,26,null,null,59,null,79,null]]}]},{"number":45,"id":"O5-O6","block":"O","label":"O5 + O6","cards":[{"code":"O5","block":"O","index":5,"grid":[[null,12,24,null,40,null,63,null,82],[null,null,null,32,44,57,null,74,90],[6,null,27,null,49,null,66,75,null]]},{"code":"O6","block":"O","index":6,"grid":[[null,16,22,null,46,52,64,null,null],[1,19,null,35,null,53,null,71,null],[3,null,29,38,null,56,null,null,89]]}]},{"number":46,"id":"P1-P2","block":"P","label":"P1 + P2","cards":[{"code":"P1","block":"P","index":1,"grid":[[3,null,24,null,null,51,null,75,83],[null,12,null,33,49,56,null,77,null],[9,15,null,39,null,null,63,78,null]]},{"code":"P2","block":"P","index":2,"grid":[[null,16,null,30,null,null,60,71,81],[null,null,22,null,42,59,67,null,82],[1,18,null,null,44,null,null,76,87]]}]},{"number":47,"id":"P3-P4","block":"P","label":"P3 + P4","cards":[{"code":"P3","block":"P","index":3,"grid":[[null,null,null,31,41,null,68,70,80],[null,10,28,null,43,54,null,null,84],[6,null,29,34,null,55,null,72,null]]},{"code":"P4","block":"P","index":4,"grid":[[7,null,20,null,null,52,61,73,null],[null,14,25,null,45,58,null,null,85],[8,19,null,32,47,null,66,null,null]]}]},{"number":48,"id":"P5-P6","block":"P","label":"P5 + P6","cards":[{"code":"P5","block":"P","index":5,"grid":[[null,13,21,35,null,null,65,null,88],[5,17,23,38,null,50,null,null,null],[null,null,26,null,48,53,69,79,null]]},{"code":"P6","block":"P","index":6,"grid":[[null,11,null,36,null,57,62,null,86],[2,null,27,37,40,null,null,null,89],[4,null,null,null,46,null,64,74,90]]}]},{"number":49,"id":"Q1-Q2","block":"Q","label":"Q1 + Q2","cards":[{"code":"Q1","block":"Q","index":1,"grid":[[8,10,25,null,null,52,null,null,85],[null,null,26,39,40,null,61,null,87],[null,16,27,null,44,null,null,74,90]]},{"code":"Q2","block":"Q","index":2,"grid":[[null,11,null,34,43,null,67,null,88],[5,null,20,null,45,53,68,null,null],[7,17,null,36,null,57,null,77,null]]}]},{"number":50,"id":"Q3-Q4","block":"Q","label":"Q3 + Q4","cards":[{"code":"Q3","block":"Q","index":3,"grid":[[null,null,24,37,41,50,null,null,81],[2,18,null,null,47,54,69,null,null],[9,null,28,null,null,55,null,79,84]]},{"code":"Q4","block":"Q","index":4,"grid":[[null,null,21,null,42,56,63,71,null],[null,13,null,null,46,null,64,72,82],[3,15,null,31,null,null,66,73,null]]}]},{"number":51,"id":"Q5-Q6","block":"Q","label":"Q5 + Q6","cards":[{"code":"Q5","block":"Q","index":5,"grid":[[1,null,null,33,48,null,62,null,83],[6,null,23,35,null,null,null,70,86],[null,12,null,38,null,51,65,null,89]]},{"code":"Q6","block":"Q","index":6,"grid":[[4,14,22,null,null,58,null,75,null],[null,19,null,30,null,59,null,76,80],[null,null,29,32,49,null,60,78,null]]}]},{"number":52,"id":"R1-R2","block":"R","label":"R1 + R2","cards":[{"code":"R1","block":"R","index":1,"grid":[[5,10,null,null,null,53,null,79,81],[null,14,null,36,40,54,63,null,null],[null,16,28,null,null,55,69,null,86]]},{"code":"R2","block":"R","index":2,"grid":[[1,null,24,null,null,50,64,78,null],[null,17,27,31,41,null,66,null,null],[9,null,29,null,44,57,null,null,82]]}]},{"number":53,"id":"R3-R4","block":"R","label":"R3 + R4","cards":[{"code":"R3","block":"R","index":3,"grid":[[7,13,null,33,null,null,null,71,80],[null,null,null,null,45,52,68,73,84],[null,18,21,34,48,null,null,null,88]]},{"code":"R4","block":"R","index":4,"grid":[[4,11,25,null,null,null,null,72,85],[null,null,null,32,42,51,null,74,87],[6,null,null,37,null,56,65,null,90]]}]},{"number":54,"id":"R5-R6","block":"R","label":"R5 + R6","cards":[{"code":"R5","block":"R","index":5,"grid":[[2,null,null,35,null,58,61,null,83],[8,12,null,38,49,null,62,null,null],[null,19,20,39,null,null,67,75,null]]},{"code":"R6","block":"R","index":6,"grid":[[null,15,22,30,43,null,null,70,null],[3,null,23,null,46,null,null,76,89],[null,null,26,null,47,59,60,77,null]]}]},{"number":55,"id":"S1-S2","block":"S","label":"S1 + S2","cards":[{"code":"S1","block":"S","index":1,"grid":[[1,10,25,null,null,57,null,null,81],[null,18,null,31,49,null,63,null,83],[null,null,null,37,null,58,68,77,84]]},{"code":"S2","block":"S","index":2,"grid":[[null,null,20,null,42,null,61,71,80],[3,16,null,34,null,null,69,null,82],[null,19,23,null,null,56,null,72,85]]}]},{"number":56,"id":"S3-S4","block":"S","label":"S3 + S4","cards":[{"code":"S3","block":"S","index":3,"grid":[[5,12,null,30,null,null,null,74,88],[null,15,24,null,null,52,60,79,null],[6,null,null,32,41,53,66,null,null]]},{"code":"S4","block":"S","index":4,"grid":[[4,11,null,null,43,50,null,null,89],[8,null,null,39,44,51,62,null,null],[null,null,22,null,45,55,65,75,null]]}]},{"number":57,"id":"S5-S6","block":"S","label":"S5 + S6","cards":[{"code":"S5","block":"S","index":5,"grid":[[null,13,null,36,40,54,null,73,null],[null,14,26,38,null,null,64,76,null],[2,null,27,null,46,null,null,78,86]]},{"code":"S6","block":"S","index":6,"grid":[[null,17,21,null,47,null,67,null,87],[7,null,28,33,null,null,null,70,90],[9,null,29,35,48,59,null,null,null]]}]},{"number":58,"id":"T1-T2","block":"T","label":"T1 + T2","cards":[{"code":"T1","block":"T","index":1,"grid":[[1,19,21,null,null,null,64,73,null],[null,null,23,32,48,null,68,78,null],[2,null,29,34,null,58,null,null,90]]},{"code":"T2","block":"T","index":2,"grid":[[null,null,26,null,44,null,65,70,85],[null,14,null,39,46,57,69,null,null],[9,null,null,null,47,59,null,76,87]]}]},{"number":59,"id":"T3-T4","block":"T","label":"T3 + T4","cards":[{"code":"T3","block":"T","index":3,"grid":[[3,16,20,null,null,null,66,null,84],[7,null,28,null,41,51,null,79,null],[null,17,null,35,49,55,null,null,86]]},{"code":"T4","block":"T","index":4,"grid":[[null,10,22,31,null,null,60,null,81],[4,11,null,null,null,53,67,75,null],[null,null,null,36,40,56,null,77,83]]}]},{"number":60,"id":"T5-T6","block":"T","label":"T5 + T6","cards":[{"code":"T5","block":"T","index":5,"grid":[[6,null,24,null,45,50,null,null,80],[8,18,null,33,null,null,62,null,89],[null,null,25,37,null,52,63,72,null]]},{"code":"T6","block":"T","index":6,"grid":[[null,12,null,30,42,54,null,71,null],[null,13,null,38,null,null,61,74,82],[5,15,27,null,43,null,null,null,88]]}]},{"number":61,"id":"U1-U2","block":"U","label":"U1 + U2","cards":[{"code":"U1","block":"U","index":1,"grid":[[null,17,22,null,41,56,null,70,null],[null,null,null,32,44,57,66,null,86],[4,null,23,36,null,null,null,79,90]]},{"code":"U2","block":"U","index":2,"grid":[[7,null,null,null,null,55,60,76,84],[null,16,null,31,45,null,68,78,null],[9,18,26,37,null,59,null,null,null]]}]},{"number":62,"id":"U3-U4","block":"U","label":"U3 + U4","cards":[{"code":"U3","block":"U","index":3,"grid":[[null,11,21,35,46,null,null,null,85],[3,13,25,null,null,50,null,72,null],[null,null,28,null,null,52,67,77,88]]},{"code":"U4","block":"U","index":4,"grid":[[null,15,null,null,47,51,63,74,null],[null,null,null,34,48,54,null,75,81],[2,null,29,null,49,null,64,null,89]]}]},{"number":63,"id":"U5-U6","block":"U","label":"U5 + U6","cards":[{"code":"U5","block":"U","index":5,"grid":[[1,10,20,null,42,null,61,null,null],[5,12,null,39,null,null,62,null,83],[8,null,27,null,null,53,69,73,null]]},{"code":"U6","block":"U","index":6,"grid":[[null,14,null,30,40,null,65,null,80],[null,19,24,33,null,58,null,null,82],[6,null,null,38,43,null,null,71,87]]}]},{"number":64,"id":"V1-V2","block":"V","label":"V1 + V2","cards":[{"code":"V1","block":"V","index":1,"grid":[[null,11,null,null,null,58,63,72,80],[3,null,29,31,null,null,null,75,81],[null,null,null,36,41,null,69,78,89]]},{"code":"V2","block":"V","index":2,"grid":[[5,17,null,34,44,null,null,null,82],[null,null,24,null,49,50,60,null,88],[8,null,27,35,null,59,null,76,null]]}]},{"number":65,"id":"V3-V4","block":"V","label":"V3 + V4","cards":[{"code":"V3","block":"V","index":3,"grid":[[null,null,20,32,42,null,66,73,null],[4,null,null,37,null,53,67,null,83],[7,16,22,null,47,null,null,null,87]]},{"code":"V4","block":"V","index":4,"grid":[[null,14,21,30,45,51,null,null,null],[null,18,null,null,46,55,64,null,90],[1,19,25,null,null,56,null,77,null]]}]},{"number":66,"id":"V5-V6","block":"V","label":"V5 + V6","cards":[{"code":"V5","block":"V","index":5,"grid":[[null,10,28,null,43,52,62,null,null],[null,null,null,38,48,54,null,79,84],[6,12,null,39,null,null,65,null,85]]},{"code":"V6","block":"V","index":6,"grid":[[null,13,23,null,null,57,null,70,86],[2,15,null,33,null,null,61,71,null],[9,null,26,null,40,null,68,74,null]]}]},{"number":67,"id":"W1-W2","block":"W","label":"W1 + W2","cards":[{"code":"W1","block":"W","index":1,"grid":[[1,12,null,35,44,null,null,null,85],[null,15,22,null,46,57,66,null,null],[2,null,23,36,null,59,null,71,null]]},{"code":"W2","block":"W","index":2,"grid":[[null,null,null,32,40,51,null,70,80],[null,11,null,34,49,null,63,null,87],[8,null,24,null,null,null,69,77,88]]}]},{"number":68,"id":"W3-W4","block":"W","label":"W3 + W4","cards":[{"code":"W3","block":"W","index":3,"grid":[[5,16,25,31,null,null,67,null,null],[7,19,null,null,41,53,null,76,null],[null,null,29,33,43,54,null,null,90]]},{"code":"W4","block":"W","index":4,"grid":[[4,null,20,null,null,null,61,73,82],[null,13,null,null,47,50,64,78,null],[6,null,null,30,null,52,68,null,83]]}]},{"number":69,"id":"W5-W6","block":"W","label":"W5 + W6","cards":[{"code":"W5","block":"W","index":5,"grid":[[null,14,21,39,45,null,null,72,null],[null,18,27,null,null,56,65,74,null],[3,null,28,null,48,58,null,null,84]]},{"code":"W6","block":"W","index":6,"grid":[[null,10,null,37,42,null,null,75,81],[9,null,null,38,null,null,60,79,86],[null,17,26,null,null,55,62,null,89]]}]},{"number":70,"id":"X1-X2","block":"X","label":"X1 + X2","cards":[{"code":"X1","block":"X","index":1,"grid":[[5,12,null,31,40,null,63,null,null],[8,null,null,35,44,55,null,null,80],[null,null,29,36,null,57,66,78,null]]},{"code":"X2","block":"X","index":2,"grid":[[null,null,26,null,null,58,61,71,84],[null,null,28,32,42,null,null,72,85],[2,14,null,null,46,null,null,75,89]]}]},{"number":71,"id":"X3-X4","block":"X","label":"X3 + X4","cards":[{"code":"X3","block":"X","index":3,"grid":[[3,11,21,null,43,null,68,null,null],[4,19,null,30,null,53,null,null,86],[null,null,23,33,49,null,null,70,90]]},{"code":"X4","block":"X","index":4,"grid":[[null,null,20,34,null,51,null,76,87],[null,13,27,null,null,56,60,79,null],[9,15,null,null,45,59,null,null,88]]}]},{"number":72,"id":"X5-X6","block":"X","label":"X5 + X6","cards":[{"code":"X5","block":"X","index":5,"grid":[[null,16,null,37,47,52,null,null,81],[6,17,24,null,48,null,67,null,null],[null,18,25,38,null,null,69,77,null]]},{"code":"X6","block":"X","index":6,"grid":[[1,null,22,null,null,50,62,null,82],[7,null,null,null,41,54,64,73,null],[null,10,null,39,null,null,65,74,83]]}]},{"number":73,"id":"Y1-Y2","block":"Y","label":"Y1 + Y2","cards":[{"code":"Y1","block":"Y","index":1,"grid":[[null,null,20,32,41,53,null,null,84],[null,10,22,null,null,null,61,72,89],[9,null,24,null,47,null,69,74,null]]},{"code":"Y2","block":"Y","index":2,"grid":[[4,null,null,31,44,null,64,null,80],[null,15,25,34,null,null,null,73,81],[null,16,null,35,null,56,68,null,86]]}]},{"number":74,"id":"Y3-Y4","block":"Y","label":"Y3 + Y4","cards":[{"code":"Y3","block":"Y","index":3,"grid":[[null,null,null,30,43,55,null,71,83],[7,14,null,null,46,null,null,76,85],[null,19,29,38,null,null,62,null,87]]},{"code":"Y4","block":"Y","index":4,"grid":[[null,13,null,null,45,50,63,null,88],[2,null,26,33,null,54,65,null,null],[3,null,null,null,49,57,67,79,null]]}]},{"number":75,"id":"Y5-Y6","block":"Y","label":"Y5 + Y6","cards":[{"code":"Y5","block":"Y","index":5,"grid":[[5,null,21,null,null,58,66,75,null],[6,18,23,37,null,null,null,null,82],[8,null,null,39,42,59,null,77,null]]},{"code":"Y6","block":"Y","index":6,"grid":[[null,11,27,36,40,null,null,70,null],[1,12,null,null,null,51,null,78,90],[null,17,28,null,48,52,60,null,null]]}]},{"number":76,"id":"Z1-Z2","block":"Z","label":"Z1 + Z2","cards":[{"code":"Z1","block":"Z","index":1,"grid":[[null,16,21,39,null,null,61,72,null],[2,null,26,null,null,55,62,null,81],[6,17,null,null,49,null,null,77,88]]},{"code":"Z2","block":"Z","index":2,"grid":[[1,null,28,34,null,58,null,null,83],[3,14,null,null,40,null,null,76,84],[5,null,29,null,null,59,64,78,null]]}]},{"number":77,"id":"Z3-Z4","block":"Z","label":"Z3 + Z4","cards":[{"code":"Z3","block":"Z","index":3,"grid":[[null,10,20,32,44,50,null,null,null],[null,18,22,null,null,53,null,71,85],[7,null,25,36,null,null,65,79,null]]},{"code":"Z4","block":"Z","index":4,"grid":[[9,11,null,33,42,null,60,null,null],[null,null,23,38,null,51,68,70,null],[null,15,null,null,null,52,69,75,87]]}]},{"number":78,"id":"Z5-Z6","block":"Z","label":"Z5 + Z6","cards":[{"code":"Z5","block":"Z","index":5,"grid":[[null,null,null,31,41,54,66,null,80],[null,null,24,35,47,null,null,73,82],[4,19,null,null,48,56,null,null,90]]},{"code":"Z6","block":"Z","index":6,"grid":[[null,12,27,30,43,null,null,null,86],[null,13,null,37,45,null,63,74,null],[8,null,null,null,46,57,67,null,89]]}]}],"cardOwners":{},"cardFilterLetter":"ALL","highlightCardHits":true,"onlineRoomCode":"","hostBaseUrl":""}</script></head>
 <body>
   <!-- Header -->
   <header class="topbar">
@@ -1239,7 +1283,7 @@
           </div>
         </div>
         <div class="header-actions">
-          <span id="saveIndicator" class="status-pill" title="Tudo é salvo automaticamente neste aparelho" style="border-color: var(--emerald-border); color: rgb(110, 231, 183);">💾 Salvo 17:12</span>
+          <span id="saveIndicator" class="status-pill" title="Tudo é salvo automaticamente neste aparelho" style="border-color: var(--emerald-border); color: rgb(110, 231, 183);">💾 Salvo 17:48</span>
           <span id="statusPill" class="status-pill">
             <span class="status-dot"></span>
             <span id="statusText">Pronto • 0/90</span>
@@ -1272,16 +1316,22 @@
   </header>
 
   <main class="container" id="hostAppRoot">
-    <!-- Real-time incoming claim alert banner -->
+    <!-- Real-time incoming claims queue (supports multiple simultaneous claims!) -->
     <div id="claimAlertBar" class="claim-alert-bar">
+      <div class="row-flex space-between">
+        <div style="font-size:15px; font-weight:900; color:#fde68a;" id="claimAlertHeading">🙋 Pedidos de Conferência (Sorteio Pausado)</div>
+        <button id="btnClearAllClaims" class="btn btn-muted btn-sm">Dispensar Todos</button>
+      </div>
+      <div id="claimQueueList" style="display:grid; gap:8px;"></div>
+    </div>
+
+    <!-- Pending tiebreaks bar -->
+    <div id="tiebreakAlertBar" class="tiebreak-alert-bar">
       <div>
-        <div style="font-size:15px; font-weight:900; color:#fde68a;" id="claimAlertTitle">🙋 Aviso de Vitória!</div>
-        <div style="font-size:13px; color:#f8fafc; margin-top:2px;" id="claimAlertSub">Sorteio pausado automaticamente para conferência.</div>
+        <div style="font-size:14px; font-weight:800; color:#ddd6fe;" id="tiebreakBarText">⚖️ Desempates pendentes para o final da rodada</div>
+        <div class="muted">Os valores ficam reservados até você sortear ou escolher o vencedor do desempate.</div>
       </div>
-      <div class="row-flex">
-        <button id="btnClaimVerifyNow" class="btn btn-emerald btn-sm">🔍 Conferir Cartela Agora</button>
-        <button id="btnClaimDismiss" class="btn btn-rose btn-sm">✕ Recusar / Dispensar</button>
-      </div>
+      <button id="btnOpenTiebreaks" class="btn btn-amber btn-sm">⚖️ Resolver Desempates</button>
     </div>
 
     <!-- ==================== TAB 1: SORTEADOR ==================== -->
@@ -2439,9 +2489,24 @@
         <select id="verifyCardSelect" class="select" style="padding:7px 10px; font-size:13px;"></select>
       </div>
 
+      <div id="verifyStagedWinners" style="margin-bottom:10px;"></div>
       <div id="verifyResultArea"></div>
 
       <div class="modal-footer" id="verifyFooter"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DESEMPATES DO FINAL DA RODADA ==================== -->
+  <div id="modalTiebreaks" class="modal-backdrop">
+    <div class="modal" style="max-width:560px;">
+      <div class="modal-header">
+        <h3>⚖️ Desempates da Rodada</h3>
+        <button class="btn-ghost" data-close-modal="modalTiebreaks">✕</button>
+      </div>
+      <div id="tiebreaksModalBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-muted btn-sm" data-close-modal="modalTiebreaks">Fechar</button>
+      </div>
     </div>
   </div>
 
@@ -2993,6 +3058,8 @@
           roundDrafts: {},
           // Closed games ledger (persists until user resets session)
           ledger: [],
+          // Tied games deferred for end-of-round tiebreak
+          pendingTiebreaks: [],
           // Paid transfer keys
           paidTransfers: {},
           // Draw state
@@ -3039,6 +3106,9 @@
         }
         if (!merged.cardOwners || typeof merged.cardOwners !== 'object') {
           merged.cardOwners = {};
+        }
+        if (!Array.isArray(merged.pendingTiebreaks)) {
+          merged.pendingTiebreaks = [];
         }
         return merged;
       }
@@ -3422,34 +3492,50 @@
 
       function confirmFinishDraw() {
         pauseDraw();
+        const tbCount = (state.pendingTiebreaks || []).length;
+        const tbNotice = tbCount > 0
+          ? `<div style="margin-top:10px;padding:10px;border-radius:10px;background:rgba(167,139,250,0.18);border:1px solid #a78bfa;color:#ddd6fe;"><strong>⚖️ Atenção:</strong> há <strong>${tbCount} ${tbCount === 1 ? 'desempate pendente' : 'desempates pendentes'}</strong> nesta rodada! Você pode resolvê-lo agora mesmo.</div>`
+          : '';
+        const btns = [
+          { label: 'Cancelar', cls: 'btn-muted' }
+        ];
+        if (tbCount > 0) {
+          btns.push({
+            label: `⚖️ Resolver Desempates (${tbCount})`,
+            cls: 'btn-emerald',
+            onClick: () => openTiebreaksModal()
+          });
+        }
+        btns.push(
+          {
+            label: 'Só limpar globo',
+            cls: 'btn-sky',
+            onClick: () => {
+              state.draw.called = [];
+              saveState();
+              renderAll();
+              broadcastOnlineState();
+              showToast('Globo zerado! Pronto para sortear.', 'success');
+            }
+          },
+          {
+            label: 'Limpar globo + Nova Rodada #' + (state.roundNumber + 1),
+            cls: 'btn-amber',
+            onClick: () => {
+              state.draw.called = [];
+              state.roundNumber += 1;
+              state.roundDrafts = {};
+              saveState();
+              renderAll();
+              broadcastOnlineState();
+              showToast('Rodada #' + state.roundNumber + ' iniciada e globo zerado!', 'success');
+            }
+          }
+        );
         openDialog({
           title: 'Finalizar Rodada do Sorteador?',
-          bodyHtml: `Você sorteou <strong>${state.draw.called.length} de 90</strong> bolas. Deseja limpar o globo para iniciar uma nova rodada?<br><br><span style="color:#94a3b8;font-size:12px;">Os jogadores, cartões e o saldo acumulado de apostas serão mantidos.</span>`,
-          buttons: [
-            { label: 'Cancelar', cls: 'btn-muted' },
-            {
-              label: 'Só limpar globo',
-              cls: 'btn-sky',
-              onClick: () => {
-                state.draw.called = [];
-                saveState();
-                renderAll();
-                showToast('Globo zerado! Pronto para sortear.', 'success');
-              }
-            },
-            {
-              label: 'Limpar globo + Nova Rodada #' + (state.roundNumber + 1),
-              cls: 'btn-amber',
-              onClick: () => {
-                state.draw.called = [];
-                state.roundNumber += 1;
-                state.roundDrafts = {};
-                saveState();
-                renderAll();
-                showToast('Rodada #' + state.roundNumber + ' iniciada e globo zerado!', 'success');
-              }
-            }
-          ]
+          bodyHtml: `Você sorteou <strong>${state.draw.called.length} de 90</strong> bolas. Deseja limpar o globo para iniciar uma nova rodada?${tbNotice}<br><br><span style="color:#94a3b8;font-size:12px;">Os jogadores, cartelas e o saldo acumulado de apostas serão mantidos.</span>`,
+          buttons: btns
         });
       }
 
@@ -3460,6 +3546,11 @@
           if (entry.round === roundNum) {
             const names = (entry.payouts || []).map(w => w.playerName);
             if (!map.has(entry.gameId)) map.set(entry.gameId, names);
+          }
+        });
+        (state.pendingTiebreaks || []).forEach(tb => {
+          if (tb.round === roundNum && !map.has(tb.gameId)) {
+            map.set(tb.gameId, ['⚖️ Desempate']);
           }
         });
         return map;
@@ -3512,7 +3603,142 @@
         };
       }
 
-      function closeGameRound(gameId) {
+      function deferGameForTiebreak(gameId, winnerIds) {
+        const game = state.games.find(g => g.id === gameId);
+        if (!game) return;
+        const draft = getOrInitDraft(gameId);
+        const { unitCents, potCents } = computeGamePot(gameId);
+
+        const bets = [];
+        state.players.forEach(p => {
+          if (!p.active) return;
+          const part = draft.participants[p.id] || { in: true };
+          if (part.in) {
+            const cards = Math.max(1, Number(p.cards) || 1);
+            bets.push({
+              playerId: p.id,
+              playerName: p.name,
+              cards,
+              amountCents: cards * unitCents
+            });
+          }
+        });
+
+        const tiedPlayers = winnerIds.map(wid => {
+          const pl = state.players.find(p => p.id === wid);
+          return { id: wid, name: pl ? pl.name : 'Jogador' };
+        });
+
+        state.pendingTiebreaks.push({
+          id: uid('tb'),
+          round: state.roundNumber,
+          gameId: game.id,
+          gameName: game.name,
+          mult: draft.mult,
+          baseQuotaCents: state.baseQuotaCents,
+          unitCents,
+          potCents,
+          bets,
+          tiedPlayers,
+          timestamp: new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
+        });
+
+        draft.winners = [];
+        saveState();
+        renderAll();
+        broadcastOnlineState();
+        showToast(`⚖️ Empate em ${game.name} salvo para desempate no final da rodada!`, 'warn');
+      }
+
+      function resolveTiebreak(tbId, winnerIds) {
+        const idx = (state.pendingTiebreaks || []).findIndex(t => t.id === tbId);
+        if (idx === -1) return;
+        const tb = state.pendingTiebreaks[idx];
+        const shareBase = Math.floor(tb.potCents / winnerIds.length);
+        let remainder = tb.potCents - shareBase * winnerIds.length;
+        const payouts = winnerIds.map(wid => {
+          const extra = remainder > 0 ? 1 : 0;
+          if (remainder > 0) remainder -= 1;
+          const pl = tb.tiedPlayers.find(p => p.id === wid) || state.players.find(p => p.id === wid);
+          return {
+            playerId: wid,
+            playerName: pl ? pl.name : 'Jogador',
+            amountCents: shareBase + extra
+          };
+        });
+
+        state.ledger.unshift({
+          id: uid('led'),
+          round: tb.round,
+          gameId: tb.gameId,
+          gameName: tb.gameName + (winnerIds.length === 1 ? ' (Desempate)' : ' (Empate)'),
+          mult: tb.mult,
+          baseQuotaCents: tb.baseQuotaCents,
+          unitCents: tb.unitCents,
+          potCents: tb.potCents,
+          bets: tb.bets,
+          payouts,
+          timestamp: new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
+        });
+
+        state.pendingTiebreaks.splice(idx, 1);
+        saveState();
+        renderAll();
+        renderTiebreaksModal();
+        broadcastOnlineState();
+        const names = payouts.map(w => w.playerName).join(', ');
+        showToast(`🏆 Desempate de ${tb.gameName} resolvido: ${names} (${formatBRL(tb.potCents)})!`, 'success');
+      }
+
+      function renderTiebreakBar() {
+        const bar = document.getElementById('tiebreakAlertBar');
+        const txt = document.getElementById('tiebreakBarText');
+        if (!bar) return;
+        const list = state.pendingTiebreaks || [];
+        if (list.length === 0) {
+          bar.classList.remove('show');
+          return;
+        }
+        bar.classList.add('show');
+        const summary = list.map(t => `${t.gameName} (${t.tiedPlayers.map(p => p.name).join(' × ')})`).join(' • ');
+        txt.textContent = `⚖️ ${list.length} ${list.length === 1 ? 'desempate pendente' : 'desempates pendentes'}: ${summary}`;
+      }
+
+      function renderTiebreaksModal() {
+        const body = document.getElementById('tiebreaksModalBody');
+        if (!body) return;
+        const list = state.pendingTiebreaks || [];
+        if (list.length === 0) {
+          body.innerHTML = `<div class="empty-state">Nenhum desempate pendente! Todos os prêmios já foram definidos.</div>`;
+          return;
+        }
+        body.innerHTML = list.map(tb => {
+          const playerBtns = tb.tiedPlayers.map(p =>
+            `<button class="btn btn-emerald btn-sm" data-tb-pick="${escapeHtml(tb.id)}" data-tb-win="${escapeHtml(p.id)}">🏆 ${escapeHtml(p.name)}</button>`
+          ).join('');
+          return `
+            <div class="card" style="padding:12px; margin-bottom:10px; background:var(--bg-elev);">
+              <div class="row-flex space-between" style="margin-bottom:6px;">
+                <strong>Rodada #${tb.round} — ${escapeHtml(tb.gameName)}</strong>
+                <span class="badge badge-active tabular">Pote: ${formatBRL(tb.potCents)}</span>
+              </div>
+              <div class="muted" style="margin-bottom:10px;">Empatados: <strong>${escapeHtml(tb.tiedPlayers.map(p => p.name).join(', '))}</strong></div>
+              <div class="row-flex" style="margin-bottom:8px;">
+                <button class="btn btn-amber btn-sm" data-tb-draw="${escapeHtml(tb.id)}">🎲 Sortear Pedra Maior (1–90)</button>
+                <button class="btn btn-sky btn-sm" data-tb-split="${escapeHtml(tb.id)}">🤝 Dividir Pote Igual</button>
+              </div>
+              <div class="muted" style="margin-bottom:5px;">Ou escolha manualmente quem venceu o desempate:</div>
+              <div class="row-flex">${playerBtns}</div>
+            </div>`;
+        }).join('');
+      }
+
+      function openTiebreaksModal() {
+        renderTiebreaksModal();
+        document.getElementById('modalTiebreaks').classList.add('open');
+      }
+
+      function closeGameRound(gameId, forceSplit = false) {
         const game = state.games.find(g => g.id === gameId);
         if (!game) return;
         const draft = getOrInitDraft(gameId);
@@ -3541,6 +3767,31 @@
         const validWinners = draft.winners.filter(wid => bets.some(b => b.playerId === wid));
         if (validWinners.length === 0) {
           showToast('Marque quem ganhou esta modalidade antes de fechar.', 'warn');
+          return;
+        }
+
+        if (validWinners.length >= 2 && !forceSplit) {
+          const names = validWinners.map(wid => {
+            const pl = state.players.find(p => p.id === wid);
+            return pl ? pl.name : 'Jogador';
+          });
+          openDialog({
+            title: `⚖️ Empate em ${game.name}!`,
+            bodyHtml: `<strong>${escapeHtml(names.join(', '))}</strong> empataram em <strong>${escapeHtml(game.name)}</strong> (pote de <strong>${formatBRL(potCents)}</strong>).<br><br>Como a mesa prefere resolver?`,
+            buttons: [
+              { label: 'Cancelar', cls: 'btn-muted' },
+              {
+                label: '🤝 Dividir o dinheiro agora',
+                cls: 'btn-emerald',
+                onClick: () => closeGameRound(gameId, true)
+              },
+              {
+                label: '⚖️ Desempate no final da rodada',
+                cls: 'btn-amber',
+                onClick: () => deferGameForTiebreak(gameId, validWinners)
+              }
+            ]
+          });
           return;
         }
 
@@ -4173,6 +4424,7 @@
           v.classList.toggle('active', v.id === 'view-' + state.activeTab);
         });
         updateHeaderStatus();
+        renderTiebreakBar();
         renderSorteador(false);
         renderRodada();
         renderMesa();
@@ -4268,7 +4520,8 @@
       // ==================== SALA ONLINE EM TEMPO REAL (WebRTC PeerJS + BroadcastChannel) ====================
       let hostPeer = null;
       let hostConnections = new Map(); // peerId -> conn
-      let pendingClaim = null; // { peerId, playerId, playerName, gameId, gameName, cardNums }
+      let pendingClaims = []; // Array of { id, peerId, playerId, playerName, gameId, gameName, cardNums }
+      let stagedVerifiedWinners = { gameId: null, winners: [] }; // Accumulates multiple confirmed winners for tie handling
       let localChannel = null;
       try {
         if ('BroadcastChannel' in window) localChannel = new BroadcastChannel('bingo_em_casa_live_v1');
@@ -4332,40 +4585,88 @@
         } catch (e) {}
       }
 
+      function renderClaimQueueBar() {
+        const bar = document.getElementById('claimAlertBar');
+        const heading = document.getElementById('claimAlertHeading');
+        const listEl = document.getElementById('claimQueueList');
+        if (!bar || !listEl) return;
+
+        if (pendingClaims.length === 0) {
+          bar.classList.remove('show');
+          return;
+        }
+        bar.classList.add('show');
+        const lastB = state.draw.called.length ? state.draw.called[state.draw.called.length - 1] : '—';
+        heading.textContent = `🙋 ${pendingClaims.length} ${pendingClaims.length === 1 ? 'pedido de conferência' : 'pedidos de conferência simultâneos'} (Pausado na bola ${lastB})`;
+
+        listEl.innerHTML = pendingClaims.map(cl => {
+          const cardsTxt = cl.cardNums && cl.cardNums.length ? `Cartela ${cl.cardNums.join(', ')}` : 'Sem cartela';
+          return `
+            <div class="claim-queue-item">
+              <div>
+                <strong style="color:#fde68a; font-size:14px;">${escapeHtml(cl.playerName)}</strong>
+                <span> pediu </span>
+                <strong style="color:#6ee7b7;">${escapeHtml(cl.gameName)}</strong>
+                <span class="muted"> (${escapeHtml(cardsTxt)})</span>
+              </div>
+              <div class="row-flex">
+                <button class="btn btn-emerald btn-sm" data-claim-verify="${escapeHtml(cl.id)}">🔍 Conferir</button>
+                <button class="btn btn-rose btn-sm" data-claim-reject="${escapeHtml(cl.id)}">✕ Recusar</button>
+              </div>
+            </div>`;
+        }).join('');
+      }
+
       function handleIncomingClaim(claim, sourcePeerId) {
         // Auto-pause the draw immediately!
         if (isRunning) pauseDraw();
         playClaimAlertSound();
-        pendingClaim = { ...claim, peerId: sourcePeerId || null };
 
-        const bar = document.getElementById('claimAlertBar');
-        const title = document.getElementById('claimAlertTitle');
-        const sub = document.getElementById('claimAlertSub');
-        const cardsTxt = claim.cardNums && claim.cardNums.length ? ` (Cartela ${claim.cardNums.join(', ')})` : '';
-        title.textContent = `🙋 ${claim.playerName} avisou que bateu ${claim.gameName}${cardsTxt}!`;
-        sub.textContent = `Sorteio pausado automaticamente na bola ${state.draw.called.length ? state.draw.called[state.draw.called.length - 1] : '—'}. Clique para conferir.`;
-        bar.classList.add('show');
+        // Deduplicate by playerId + gameId so multiple simultaneous players all stay on screen!
+        const exists = pendingClaims.some(c => c.playerId === claim.playerId && c.gameId === claim.gameId);
+        if (!exists) {
+          pendingClaims.push({ ...claim, id: uid('clm'), peerId: sourcePeerId || null });
+        }
+        renderClaimQueueBar();
         showToast(`🙋 ${claim.playerName} pediu conferência de ${claim.gameName}!`, 'warn');
         broadcastOnlineState();
       }
 
-      function notifyClaimResult(accepted, reason) {
-        if (!pendingClaim) return;
+      function sendClaimFeedback(claimObj, accepted, reason) {
+        if (!claimObj) return;
         const msg = {
           type: 'CLAIM_RESULT',
-          playerId: pendingClaim.playerId,
-          gameName: pendingClaim.gameName,
+          playerId: claimObj.playerId,
+          gameName: claimObj.gameName,
           accepted,
           reason: reason || (accepted ? 'Vitória confirmada pela mesa!' : 'Não confirmado pela mesa. O jogo continua!')
         };
-        if (pendingClaim.peerId && hostConnections.has(pendingClaim.peerId)) {
-          try { hostConnections.get(pendingClaim.peerId).send(msg); } catch (e) {}
+        if (claimObj.peerId && hostConnections.has(claimObj.peerId)) {
+          try { hostConnections.get(claimObj.peerId).send(msg); } catch (e) {}
         }
         if (localChannel) {
           try { localChannel.postMessage({ room: state.onlineRoomCode, ...msg }); } catch (e) {}
         }
-        pendingClaim = null;
-        document.getElementById('claimAlertBar').classList.remove('show');
+      }
+
+      function notifyGameClaimsResolved(gameId, winnerIds, isTiebreak) {
+        const winSet = new Set(winnerIds || []);
+        const remaining = [];
+        for (const cl of pendingClaims) {
+          if (cl.gameId === gameId) {
+            if (winSet.has(cl.playerId)) {
+              sendClaimFeedback(cl, true, isTiebreak
+                ? `Empate confirmado em ${cl.gameName}! Desempate será feito no final da rodada.`
+                : `Vitória confirmada em ${cl.gameName}!`);
+            } else {
+              sendClaimFeedback(cl, false, `${cl.gameName} encerrado para outro(s) ganhador(es).`);
+            }
+          } else {
+            remaining.push(cl);
+          }
+        }
+        pendingClaims = remaining;
+        renderClaimQueueBar();
       }
 
       function getEffectiveBaseUrl() {
@@ -4576,11 +4877,49 @@ ${link}`);
             </div>`;
         }).join('');
 
+        // Check if THIS player validly completed any still-open modality with the latest ball (no spoiler on host!)
+        const readyWins = [];
+        const readyGameIds = new Set();
+        if (lastBall !== null) {
+          for (const g of (games || [])) {
+            if (wonObj && wonObj[g.id]) continue; // already closed
+            for (const mb of myCartelas) {
+              for (const grade of mb.cards) {
+                const ev = evaluateGradeForGame(grade, g.id, calledArr);
+                if (ev.status === 'valid') {
+                  readyWins.push({ gameId: g.id, gameName: g.name, cartelaNum: mb.number, gradeCode: grade.code, detail: ev.detail });
+                  readyGameIds.add(g.id);
+                  break;
+                }
+              }
+              if (readyGameIds.has(g.id)) break;
+            }
+          }
+        }
+
+        const winBannerHtml = readyWins.length > 0 ? `
+          <div class="player-win-banner">
+            <div style="font-size:15px; font-weight:900; color:#d1fae5; margin-bottom:6px;">
+              🎉 VOCÊ BATEU COM A BOLA ${lastBall}!
+            </div>
+            ${readyWins.map(w => `
+              <div style="margin-bottom:8px;">
+                <div style="font-size:13px; color:#f8fafc; margin-bottom:6px;">
+                  Você fez <strong>${escapeHtml(w.gameName)}</strong> na <strong>Cartela ${w.cartelaNum} (Grade ${escapeHtml(w.gradeCode)})</strong>! Aperte agora antes da próxima bola:
+                </div>
+                <button class="btn btn-emerald" style="width:100%; font-size:15px; padding:12px;" data-player-claim="${escapeHtml(w.gameId)}" data-player-claim-name="${escapeHtml(w.gameName)}">
+                  🙋 AVISAR A MESA: GANHEI ${escapeHtml(w.gameName.toUpperCase())}!
+                </button>
+              </div>
+            `).join('')}
+          </div>` : '';
+
         const claimButtonsHtml = (games || []).map(g => {
           const winners = wonObj && wonObj[g.id];
           const isClosed = Boolean(winners);
-          return `<button class="claim-btn ${isClosed ? 'closed' : ''}" data-player-claim="${escapeHtml(g.id)}" data-player-claim-name="${escapeHtml(g.name)}" ${isClosed ? 'disabled' : ''}>
-            ${isClosed ? '✕ ' + escapeHtml(g.name) : '🙋 Ganhei ' + escapeHtml(g.name)}
+          const isReady = !isClosed && readyGameIds.has(g.id);
+          return `<button class="claim-btn ${isClosed ? 'closed' : isReady ? 'hit-ready' : ''}" data-player-claim="${escapeHtml(g.id)}" data-player-claim-name="${escapeHtml(g.name)}" ${isClosed ? 'disabled' : ''}>
+            ${isClosed ? '✕ ' + escapeHtml(g.name) : isReady ? '🎉 GANHEI ' + escapeHtml(g.name) + '!' : '🙋 Ganhei ' + escapeHtml(g.name)}
           </button>`;
         }).join('');
 
@@ -4600,6 +4939,8 @@ ${link}`);
               </div>
             </div>
           </div>
+
+          ${winBannerHtml}
 
           ${cardsHtml}
 
@@ -4767,20 +5108,86 @@ ${link}`);
           }
         });
 
-        // Incoming claim alert bar actions
-        document.getElementById('btnClaimVerifyNow').addEventListener('click', () => {
-          if (!pendingClaim) return;
-          const cl = pendingClaim;
-          openVerifyModal(cl.gameId);
-          const pSel = document.getElementById('verifyPlayerSelect');
-          if (cl.playerId && Array.from(pSel.options).some(o => o.value === cl.playerId)) {
-            pSel.value = cl.playerId;
+        // Multi-claim queue bar actions
+        document.getElementById('claimQueueList').addEventListener('click', e => {
+          const verBtn = e.target.closest('[data-claim-verify]');
+          if (verBtn) {
+            const cl = pendingClaims.find(c => c.id === verBtn.dataset.claimVerify);
+            if (!cl) return;
+            openVerifyModal(cl.gameId, true);
+            const pSel = document.getElementById('verifyPlayerSelect');
+            if (cl.playerId && Array.from(pSel.options).some(o => o.value === cl.playerId)) {
+              pSel.value = cl.playerId;
+            }
+            renderVerifyResult();
+            return;
           }
+          const rejBtn = e.target.closest('[data-claim-reject]');
+          if (rejBtn) {
+            const id = rejBtn.dataset.claimReject;
+            const cl = pendingClaims.find(c => c.id === id);
+            if (cl) sendClaimFeedback(cl, false, 'Aviso recusado pela mesa. O jogo continua!');
+            pendingClaims = pendingClaims.filter(c => c.id !== id);
+            renderClaimQueueBar();
+            showToast('Pedido dispensado.', 'info');
+          }
+        });
+
+        document.getElementById('btnClearAllClaims').addEventListener('click', () => {
+          pendingClaims.forEach(cl => sendClaimFeedback(cl, false, 'Aviso dispensado pela mesa.'));
+          pendingClaims = [];
+          renderClaimQueueBar();
+          showToast('Todos os avisos foram dispensados.', 'info');
+        });
+
+        // Quick-switch inside modalVerify to check another waiting claim for the same game
+        document.getElementById('verifyStagedWinners').addEventListener('click', e => {
+          const btn = e.target.closest('[data-quick-check-player]');
+          if (!btn) return;
+          document.getElementById('verifyPlayerSelect').value = btn.dataset.quickCheckPlayer;
+          document.getElementById('verifyCardSelect').value = '';
           renderVerifyResult();
         });
-        document.getElementById('btnClaimDismiss').addEventListener('click', () => {
-          notifyClaimResult(false, 'Aviso recusado pela mesa. O sorteio continua!');
-          showToast('Aviso dispensado. Você pode retomar o sorteio.', 'info');
+
+        // Tiebreaks bar & modal actions
+        document.getElementById('btnOpenTiebreaks').addEventListener('click', openTiebreaksModal);
+        document.getElementById('tiebreaksModalBody').addEventListener('click', e => {
+          const pickBtn = e.target.closest('[data-tb-pick]');
+          if (pickBtn) {
+            resolveTiebreak(pickBtn.dataset.tbPick, [pickBtn.dataset.tbWin]);
+            return;
+          }
+          const splitBtn = e.target.closest('[data-tb-split]');
+          if (splitBtn) {
+            const tb = (state.pendingTiebreaks || []).find(t => t.id === splitBtn.dataset.tbSplit);
+            if (tb) resolveTiebreak(tb.id, tb.tiedPlayers.map(p => p.id));
+            return;
+          }
+          const drawBtn = e.target.closest('[data-tb-draw]');
+          if (drawBtn) {
+            const tb = (state.pendingTiebreaks || []).find(t => t.id === drawBtn.dataset.tbDraw);
+            if (!tb) return;
+            // Draw unique random stones 1..90 (highest wins!)
+            const pool = shuffleArr(Array.from({ length: 90 }, (_, i) => i + 1));
+            const draws = tb.tiedPlayers.map((p, idx) => ({ ...p, ball: pool[idx] }));
+            draws.sort((a, b) => b.ball - a.ball);
+            const winner = draws[0];
+            const summaryHtml = draws.map((d, i) =>
+              `<div>${i === 0 ? '🏆 ' : '• '}<strong>${escapeHtml(d.name)}</strong>: bola <strong>${d.ball}</strong></div>`
+            ).join('');
+            openDialog({
+              title: `🎲 Pedra Maior — ${tb.gameName}`,
+              bodyHtml: `${summaryHtml}<br><strong>${escapeHtml(winner.name)}</strong> venceu o desempate com a maior bola (<strong>${winner.ball}</strong>)!`,
+              buttons: [
+                { label: 'Sortear de novo', cls: 'btn-muted' },
+                {
+                  label: `🏆 Confirmar ${winner.name}`,
+                  cls: 'btn-emerald',
+                  onClick: () => resolveTiebreak(tb.id, [winner.id])
+                }
+              ]
+            });
+          }
         });
 
         // Player Screen Simulator Preview
@@ -4909,17 +5316,20 @@ ${link}`);
           }
         });
 
-        function openVerifyModal(preGameId) {
+        function openVerifyModal(preGameId, keepStaged = false) {
           if (isRunning) pauseDraw();
           const gameSel = document.getElementById('verifyGameSelect');
           const activeGames = state.games.filter(g => g.active);
           gameSel.innerHTML = activeGames.map(g =>
             `<option value="${escapeHtml(g.id)}">${escapeHtml(g.name)}</option>`
           ).join('');
-          if (preGameId && activeGames.some(g => g.id === preGameId)) {
-            gameSel.value = preGameId;
-          } else if (state.selectedGameId && activeGames.some(g => g.id === state.selectedGameId)) {
-            gameSel.value = state.selectedGameId;
+          const chosenGame = (preGameId && activeGames.some(g => g.id === preGameId))
+            ? preGameId
+            : (state.selectedGameId && activeGames.some(g => g.id === state.selectedGameId) ? state.selectedGameId : (activeGames[0] ? activeGames[0].id : ''));
+          gameSel.value = chosenGame;
+
+          if (!keepStaged || stagedVerifiedWinners.gameId !== chosenGame) {
+            stagedVerifiedWinners = { gameId: chosenGame, winners: [] };
           }
 
           const playerSel = document.getElementById('verifyPlayerSelect');
@@ -4949,6 +5359,27 @@ ${link}`);
           const calledArr = state.draw.called || [];
           const calledSet = new Set(calledArr);
           const lastBall = calledArr.length > 0 ? calledArr[calledArr.length - 1] : null;
+
+          if (stagedVerifiedWinners.gameId !== gameId) {
+            stagedVerifiedWinners = { gameId, winners: [] };
+          }
+
+          const stagedBox = document.getElementById('verifyStagedWinners');
+          const sameGamePending = pendingClaims.filter(c => c.gameId === gameId && !stagedVerifiedWinners.winners.some(w => w.id === c.playerId));
+          let stagedHtml = '';
+          if (stagedVerifiedWinners.winners.length > 0) {
+            stagedHtml += `<div style="padding:10px 12px; border-radius:10px; background:var(--emerald-bg); border:1px solid var(--emerald-border); font-size:13px; margin-bottom:8px;">
+              <strong>✅ Ganhadores já confirmados em ${escapeHtml(game ? game.name : '')}:</strong>
+              ${stagedVerifiedWinners.winners.map(w => `<span class="badge badge-active" style="margin-left:5px;">${escapeHtml(w.name)}</span>`).join('')}
+            </div>`;
+          }
+          if (sameGamePending.length > 0) {
+            stagedHtml += `<div style="padding:8px 12px; border-radius:10px; background:var(--amber-bg); border:1px solid var(--amber-border); font-size:12px;">
+              <strong>🙋 Aguardando conferência em ${escapeHtml(game ? game.name : '')}:</strong>
+              ${sameGamePending.map(c => `<button class="btn btn-amber btn-sm" style="margin:4px 0 0 6px; padding:3px 8px; font-size:11px;" data-quick-check-player="${escapeHtml(c.playerId)}">Conferir ${escapeHtml(c.playerName)}</button>`).join('')}
+            </div>`;
+          }
+          if (stagedBox) stagedBox.innerHTML = stagedHtml;
 
           const area = document.getElementById('verifyResultArea');
           const footer = document.getElementById('verifyFooter');
@@ -5049,16 +5480,97 @@ ${link}`);
           area.innerHTML = bannerHtml + cardsHtml;
 
           const effectivePlayerId = playerId || (targetCartelas[0] ? state.cardOwners[targetCartelas[0].id] : '');
+          const alreadyStaged = stagedVerifiedWinners.winners.some(w => w.id === effectivePlayerId);
+          const allConfirmedIds = [
+            ...stagedVerifiedWinners.winners.map(w => w.id),
+            ...(bestValid && effectivePlayerId && !alreadyStaged ? [effectivePlayerId] : [])
+          ];
+
           if (bestValid && effectivePlayerId && game) {
-            footer.innerHTML = `
-              <button class="btn btn-muted btn-sm" data-close-modal="modalVerify">Cancelar</button>
-              <button class="btn btn-emerald btn-sm" id="btnConfirmVerifiedWin">🏆 Confirmar Vitória (${escapeHtml(whoName)})</button>`;
-            document.getElementById('btnConfirmVerifiedWin').addEventListener('click', () => {
+            const totalWinners = allConfirmedIds.length;
+            if (totalWinners === 1) {
+              footer.innerHTML = `
+                <button class="btn btn-muted btn-sm" data-close-modal="modalVerify">Cancelar</button>
+                <button class="btn btn-sky btn-sm" id="btnStageAndCheckMore">➕ Mais alguém ganhou?</button>
+                <button class="btn btn-emerald btn-sm" id="btnFinishSingleWin">🏆 Só ${escapeHtml(whoName)} ganhou</button>`;
+              document.getElementById('btnStageAndCheckMore').addEventListener('click', () => {
+                if (!alreadyStaged) stagedVerifiedWinners.winners.push({ id: effectivePlayerId, name: whoName });
+                // Auto-select next pending claim for same game if any, else blank for manual pick
+                const nextCl = pendingClaims.find(c => c.gameId === game.id && !stagedVerifiedWinners.winners.some(w => w.id === c.playerId));
+                document.getElementById('verifyPlayerSelect').value = nextCl ? nextCl.playerId : '';
+                document.getElementById('verifyCardSelect').value = '';
+                renderVerifyResult();
+                showToast(`${whoName} confirmado(a)! Selecione o próximo jogador para conferir.`, 'success');
+              });
+              document.getElementById('btnFinishSingleWin').addEventListener('click', () => {
+                const draft = getOrInitDraft(game.id);
+                draft.winners = [effectivePlayerId];
+                closeModal('modalVerify');
+                closeGameRound(game.id, true);
+                notifyGameClaimsResolved(game.id, [effectivePlayerId], false);
+                stagedVerifiedWinners = { gameId: null, winners: [] };
+              });
+            } else {
+              // 2 or more verified winners! Offer: check another OR Split pot OR Tiebreak at end of round!
+              footer.innerHTML = `
+                <button class="btn btn-sky btn-sm" id="btnStageAndCheckMore">➕ Conferir outro</button>
+                <button class="btn btn-emerald btn-sm" id="btnTieSplitNow">🤝 Dividir entre os ${totalWinners}</button>
+                <button class="btn btn-amber btn-sm" id="btnTieDeferEnd">⚖️ Desempate no final</button>`;
+              document.getElementById('btnStageAndCheckMore').addEventListener('click', () => {
+                if (!alreadyStaged) stagedVerifiedWinners.winners.push({ id: effectivePlayerId, name: whoName });
+                const nextCl = pendingClaims.find(c => c.gameId === game.id && !stagedVerifiedWinners.winners.some(w => w.id === c.playerId));
+                document.getElementById('verifyPlayerSelect').value = nextCl ? nextCl.playerId : '';
+                document.getElementById('verifyCardSelect').value = '';
+                renderVerifyResult();
+                showToast(`${whoName} adicionado(a) ao empate! Confira o próximo jogador.`, 'success');
+              });
+              document.getElementById('btnTieSplitNow').addEventListener('click', () => {
+                const draft = getOrInitDraft(game.id);
+                draft.winners = allConfirmedIds;
+                closeModal('modalVerify');
+                closeGameRound(game.id, true);
+                notifyGameClaimsResolved(game.id, allConfirmedIds, false);
+                stagedVerifiedWinners = { gameId: null, winners: [] };
+              });
+              document.getElementById('btnTieDeferEnd').addEventListener('click', () => {
+                closeModal('modalVerify');
+                deferGameForTiebreak(game.id, allConfirmedIds);
+                notifyGameClaimsResolved(game.id, allConfirmedIds, true);
+                stagedVerifiedWinners = { gameId: null, winners: [] };
+              });
+            }
+          } else if (stagedVerifiedWinners.winners.length > 0 && game) {
+            const ids = stagedVerifiedWinners.winners.map(w => w.id);
+            const names = stagedVerifiedWinners.winners.map(w => w.name).join(', ');
+            footer.innerHTML = ids.length === 1
+              ? `<button class="btn btn-muted btn-sm" data-close-modal="modalVerify">Continuar Conferindo</button>
+                 <button class="btn btn-emerald btn-sm" id="btnCloseStagedSingle">🏆 Confirmar só ${escapeHtml(names)}</button>`
+              : `<button class="btn btn-emerald btn-sm" id="btnCloseStagedSplit">🤝 Dividir (${escapeHtml(names)})</button>
+                 <button class="btn btn-amber btn-sm" id="btnCloseStagedDefer">⚖️ Desempate no final</button>`;
+            const b1 = document.getElementById('btnCloseStagedSingle');
+            if (b1) b1.addEventListener('click', () => {
               const draft = getOrInitDraft(game.id);
-              if (!draft.winners.includes(effectivePlayerId)) draft.winners.push(effectivePlayerId);
+              draft.winners = ids;
               closeModal('modalVerify');
-              closeGameRound(game.id);
-              notifyClaimResult(true, `Vitória confirmada em ${game.name}!`);
+              closeGameRound(game.id, true);
+              notifyGameClaimsResolved(game.id, ids, false);
+              stagedVerifiedWinners = { gameId: null, winners: [] };
+            });
+            const b2 = document.getElementById('btnCloseStagedSplit');
+            if (b2) b2.addEventListener('click', () => {
+              const draft = getOrInitDraft(game.id);
+              draft.winners = ids;
+              closeModal('modalVerify');
+              closeGameRound(game.id, true);
+              notifyGameClaimsResolved(game.id, ids, false);
+              stagedVerifiedWinners = { gameId: null, winners: [] };
+            });
+            const b3 = document.getElementById('btnCloseStagedDefer');
+            if (b3) b3.addEventListener('click', () => {
+              closeModal('modalVerify');
+              deferGameForTiebreak(game.id, ids);
+              notifyGameClaimsResolved(game.id, ids, true);
+              stagedVerifiedWinners = { gameId: null, winners: [] };
             });
           } else {
             footer.innerHTML = `
@@ -5468,6 +5980,7 @@ ${link}`);
                 cls: 'btn-amber',
                 onClick: () => {
                   state.ledger = [];
+                  state.pendingTiebreaks = [];
                   state.roundNumber = 1;
                   state.roundDrafts = {};
                   state.paidTransfers = {};
